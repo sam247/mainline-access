@@ -28,7 +28,7 @@ export function GuideCollectionSection({
   return (
     <section className={cn(className)}>
       <h2 className="font-display text-2xl font-bold text-foreground md:text-3xl">{title}</h2>
-      <p className="mt-3 max-w-3xl text-muted-foreground">{description}</p>
+      <p className="mt-3 text-muted-foreground">{description}</p>
       <ul className="mt-6 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {guides.map((guide) => (
           <li key={guide.title}>

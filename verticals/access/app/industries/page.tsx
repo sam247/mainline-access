@@ -15,7 +15,7 @@ export const revalidate = false;
 export default function IndustriesPage() {
   return (
     <section className="section-padding">
-      <div className="container max-w-3xl">
+      <div className="container">
         <h1 className="mb-6 font-display text-3xl font-bold md:text-4xl">
           Industries we serve
         </h1>

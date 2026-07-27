@@ -227,24 +227,22 @@ export function NearMePage({
       />
       <section className="bg-secondary py-12">
         <div className="container">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="mb-4 font-display text-2xl font-bold">{aboutHeadingText}</h2>
-            <p className="mb-6 text-muted-foreground">{service.description}</p>
-            <h3 className="mb-3 font-display text-lg font-bold">Why Choose Us?</h3>
-            <ul className="mb-6 space-y-2">
-              {service.benefits.map((b) => (
-                <li key={b} className="flex items-start gap-2 text-sm">
-                  <span className="mt-0.5 h-4 w-4 shrink-0 text-primary">→</span>
-                  {b}
-                </li>
-              ))}
-            </ul>
-            <Button asChild>
-              <Link href={getServiceUrl(service.slug)}>
-                Learn More About {service.title}
-              </Link>
-            </Button>
-          </div>
+          <h2 className="mb-4 font-display text-2xl font-bold">{aboutHeadingText}</h2>
+          <p className="mb-6 text-muted-foreground">{service.description}</p>
+          <h3 className="mb-3 font-display text-lg font-bold">Why Choose Us?</h3>
+          <ul className="mb-6 space-y-2">
+            {service.benefits.map((b) => (
+              <li key={b} className="flex items-start gap-2 text-sm">
+                <span className="mt-0.5 h-4 w-4 shrink-0 text-primary">→</span>
+                {b}
+              </li>
+            ))}
+          </ul>
+          <Button asChild>
+            <Link href={getServiceUrl(service.slug)}>
+              Learn More About {service.title}
+            </Link>
+          </Button>
         </div>
       </section>
       <section className="section-padding">

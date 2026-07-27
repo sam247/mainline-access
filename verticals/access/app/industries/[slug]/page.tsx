@@ -35,7 +35,7 @@ export default function IndustrySlugPage({ params }: Props) {
 
   return (
     <section className="section-padding">
-      <div className="container max-w-3xl">
+      <div className="container max-w-4xl">
         <nav className="mb-6 text-sm text-muted-foreground">
           <Link href="/" className="hover:text-primary">Home</Link>
           <span className="mx-2">/</span>
@@ -47,7 +47,7 @@ export default function IndustrySlugPage({ params }: Props) {
           {industry.title}
         </h1>
         <p className="mb-6 text-lg text-muted-foreground">{industry.intro}</p>
-        <div className="prose prose-neutral mb-8 dark:prose-invert">
+        <div className="mb-8 space-y-4 text-muted-foreground">
           <p>{industry.body}</p>
         </div>
         {relatedServices.length > 0 && (

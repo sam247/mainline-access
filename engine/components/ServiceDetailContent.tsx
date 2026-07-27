@@ -536,8 +536,8 @@ export function ServiceDetailContent({
 
       <section className="section-padding">
         <div className="container">
-          <div className="grid gap-12 lg:grid-cols-3 lg:items-start">
-            <div className="lg:col-span-2">
+          <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(280px,3fr)] lg:items-start">
+            <div className="min-w-0">
               {!useCustomExpertiseFlow && (
                 <p className="mb-4 text-muted-foreground">{overviewDescriptions[overviewVariant]}</p>
               )}

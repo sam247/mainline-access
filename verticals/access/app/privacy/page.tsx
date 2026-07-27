@@ -16,7 +16,7 @@ export default function PrivacyPage() {
 
   return (
     <article className="section-padding">
-      <div className="container max-w-3xl">
+      <div className="container max-w-4xl">
         <h1 className="mb-8 font-display text-3xl font-bold md:text-4xl">Privacy Policy</h1>
         <p className="mb-6 text-muted-foreground">Last updated: March 2025.</p>
 

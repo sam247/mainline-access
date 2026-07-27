@@ -840,9 +840,9 @@ export function LocationPage({
 
       <section className="section-padding">
         <div className="container">
-          <div className="grid gap-12 lg:grid-cols-3">
-            <div className="lg:col-span-2">
-              <div className="mb-6 max-w-prose space-y-5 text-muted-foreground">
+          <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(280px,3fr)]">
+            <div className="min-w-0">
+              <div className="mb-6 space-y-5 text-muted-foreground">
                 {ukGroup && (
                   <p>
                     We cover the wider {ukGroup.regionName} area, including {ukGroup.countyName}.
@@ -926,7 +926,7 @@ export function LocationPage({
                 )}
               </div>
               {relatedServiceHubLinks && relatedServiceHubLinks.length > 0 && (
-                <div className="mb-8 max-w-prose">
+                <div className="mb-8">
                   <h2 className="mb-3 font-display text-xl font-bold">Related services</h2>
                   <p className="mb-3 text-sm text-muted-foreground">
                     Compare service overviews that are often scoped alongside this work.
@@ -943,7 +943,7 @@ export function LocationPage({
                 </div>
               )}
               {!consolidateInternalLinkBlocks && relatedProblemPageLinks && relatedProblemPageLinks.length > 0 && (
-                <div className="mb-8 max-w-prose">
+                <div className="mb-8">
                   <h2 className="mb-3 font-display text-xl font-bold">Related foundation issues</h2>
                   <ul className="list-inside list-disc space-y-2 text-muted-foreground">
                     {relatedProblemPageLinks.map((item) => (

@@ -176,7 +176,7 @@ export function ProjectDetailPage({
           <h1 className="mt-6 font-display text-3xl font-bold text-foreground md:text-4xl">
             {service.title} in {location.name} (Project)
           </h1>
-          <div className="mt-4 max-w-3xl space-y-3 text-muted-foreground">
+          <div className="mt-4 space-y-3 text-muted-foreground">
             {[project.summary].map((paragraph: string) => (
               <p key={paragraph}>{renderParagraph(paragraph)}</p>
             ))}

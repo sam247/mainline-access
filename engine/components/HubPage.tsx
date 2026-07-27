@@ -137,7 +137,7 @@ export function HubPage({
       <section className="section-padding">
         <div className="container">
           {!hideIntro && (
-            <div className="mb-8 max-w-3xl space-y-4 text-muted-foreground">
+            <div className="mb-8 space-y-4 text-muted-foreground">
               <p>
                 This hub helps you evaluate {hub.title.toLowerCase()} decisions with practical guidance before moving
                 into live project delivery.

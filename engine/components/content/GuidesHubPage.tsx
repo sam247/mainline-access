@@ -57,7 +57,7 @@ export function GuidesHubPage({
         <div className="container">
           <BreadcrumbNav items={crumbs} />
           <h1 className="mt-6 font-display text-3xl font-bold text-foreground md:text-4xl">{h1}</h1>
-          <p className="mt-4 max-w-3xl text-muted-foreground">{intro}</p>
+          <p className="mt-4 text-muted-foreground">{intro}</p>
         </div>
       </section>
 

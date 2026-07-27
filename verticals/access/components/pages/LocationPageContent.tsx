@@ -111,12 +111,12 @@ export default function LocationPageContent({ service, location, serviceSlug, lo
 
       <section className="section-padding">
         <div className="container">
-          <div className="grid gap-12 lg:grid-cols-3">
-            <div className="lg:col-span-2">
+          <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(280px,3fr)]">
+            <div className="min-w-0">
               <h2 className="mb-4 font-display text-2xl font-bold">
                 {service.title} in {location.name}
               </h2>
-              <p className="mb-6 max-w-prose text-muted-foreground">
+              <p className="mb-6 text-muted-foreground">
                 {companyInfo.name} designs and installs {service.title.toLowerCase()} for businesses, public-sector buildings, and multi-site organisations across {location.name} and {location.area}. Every solution is tailored to your site&apos;s security requirements and compliance obligations.
               </p>
               <p className="mb-8 text-muted-foreground">{service.description}</p>

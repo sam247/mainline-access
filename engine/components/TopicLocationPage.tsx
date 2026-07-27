@@ -213,14 +213,14 @@ export function TopicLocationPage({
   const whenNeededSection = (
     <section className="mb-8">
       <h2 className="mb-3 font-display text-xl font-semibold">{h2When}</h2>
-      <p className="max-w-3xl text-muted-foreground">{whenNeeded}</p>
+      <p className="text-muted-foreground">{whenNeeded}</p>
     </section>
   );
 
   const workInvolvesSection = (
     <section className="mb-8">
       <h2 className="mb-3 font-display text-xl font-semibold">{h2Work}</h2>
-      <p className="max-w-3xl text-muted-foreground">{workInvolvesEnriched}</p>
+      <p className="text-muted-foreground">{workInvolvesEnriched}</p>
     </section>
   );
 
@@ -228,7 +228,7 @@ export function TopicLocationPage({
     processItems.length > 0 ? (
       <section className="mb-8">
         <h2 className="mb-3 font-display text-xl font-semibold">{h2ProcessTitle}</h2>
-        <p className="mb-3 max-w-3xl text-muted-foreground">
+        <p className="mb-3 text-muted-foreground">
           We keep delivery structured so decisions, dependencies, and handover remain clear from start to finish.
         </p>
         <ol className="space-y-3">
@@ -261,7 +261,7 @@ export function TopicLocationPage({
 
   return (
     <main
-      className="container mx-auto px-4 py-8"
+      className="container py-8"
       {...rootSeoAttrs}
       data-layout-variant={layoutVariant}
       data-topic-category={topicCategory}
@@ -274,8 +274,8 @@ export function TopicLocationPage({
         ]}
       />
 
-      <section className="mb-8 grid grid-cols-1 items-start gap-6 lg:grid-cols-3">
-        <div className="lg:col-span-2">
+      <section className="mb-8 grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(280px,3fr)]">
+        <div className="min-w-0">
           <div
             className="relative min-h-[320px] overflow-hidden rounded-xl border border-border bg-muted"
             style={{
@@ -299,7 +299,7 @@ export function TopicLocationPage({
               </li>
             ))}
           </ul>
-          <div className="mt-8 max-w-3xl space-y-3">
+          <div className="mt-8 space-y-3">
             <p className="text-muted-foreground">{contextualOpening}</p>
             <p className="text-muted-foreground">
               {openingStructure}{" "}
@@ -368,7 +368,7 @@ export function TopicLocationPage({
 
       {afterHeroContent}
 
-      <section className="mb-8 max-w-3xl rounded-xl border border-border bg-secondary/30 p-5">
+      <section className="mb-8 rounded-xl border border-border bg-secondary/30 p-5">
         <h2 className="mb-2 font-display text-xl font-semibold">{localProofTitle}</h2>
         <p className="text-muted-foreground">{localProofText}</p>
       </section>
@@ -389,7 +389,7 @@ export function TopicLocationPage({
       {scenarioItemsForList.length >= 2 ? (
         <section className="mb-8">
           <h2 className="mb-3 font-display text-xl font-semibold">{h2Signs}</h2>
-          <p className="mb-3 max-w-3xl text-muted-foreground">
+          <p className="mb-3 text-muted-foreground">
             These are typical triggers we see across {location.name} and {location.area} before teams move to
             implementation.
           </p>
@@ -403,13 +403,13 @@ export function TopicLocationPage({
 
       <section className="mb-8">
         <h2 className="mb-3 font-display text-xl font-semibold">{h2Cost}</h2>
-        <p className="max-w-3xl text-muted-foreground">{costComplexityEnriched}</p>
+        <p className="text-muted-foreground">{costComplexityEnriched}</p>
       </section>
 
       {useCaseItemsForList.length >= 2 ? (
         <section className="mb-8">
           <h2 className="mb-3 font-display text-xl font-semibold">{h2UseCases}</h2>
-          <p className="mb-3 max-w-3xl text-muted-foreground">
+          <p className="mb-3 text-muted-foreground">
             Scope varies by building type, programme pressure, and operational constraints, so early planning usually
             improves delivery quality and speed.
           </p>
@@ -425,7 +425,7 @@ export function TopicLocationPage({
 
       {bodyContextLine && (
         <section className="mb-8">
-          <p className="max-w-3xl text-muted-foreground">{bodyContextLine}</p>
+          <p className="text-muted-foreground">{bodyContextLine}</p>
         </section>
       )}
 

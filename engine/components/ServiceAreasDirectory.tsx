@@ -92,7 +92,7 @@ export function ServiceAreasDirectory({
       <section className="border-b border-border bg-background py-10 md:py-12">
         <div className="container">
           <h2 className="font-display text-2xl font-bold text-foreground md:text-3xl">{introTitle}</h2>
-          <p className="mt-3 max-w-3xl text-muted-foreground md:text-lg">{introBody}</p>
+          <p className="mt-3 text-muted-foreground md:text-lg">{introBody}</p>
           <p className="mt-4 text-sm font-medium text-muted-foreground">
             {regions.length} regions · {totalLocations} locations across the UK
           </p>

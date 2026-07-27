@@ -226,8 +226,8 @@ export function InfoPage({
       </section>
       <section className="section-padding" data-layout-variant={["A", "B", "C"][openingVariant]}>
         <div className="container">
-          <div className="grid gap-12 lg:grid-cols-3 lg:items-start">
-            <div className="lg:col-span-2">
+          <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(280px,3fr)] lg:items-start">
+            <div className="min-w-0">
               {primaryOpening ? (
                 <p className="mb-6 text-lg text-muted-foreground">{primaryOpening}</p>
               ) : null}
