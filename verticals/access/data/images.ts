@@ -6,10 +6,10 @@
 
 export const serviceImagePrompts: Record<string, string> = {
   "access-control-systems": "commercial office access control keypad and card entry system",
-  "commercial-cctv-installation": "technician installing commercial CCTV security camera on building ceiling",
-  "ip-camera-systems": "modern IP security camera mounted in commercial building",
-  "perimeter-security-systems": "industrial perimeter security cameras protecting warehouse fence",
-  "security-system-integration": "security monitoring control room with multiple surveillance screens",
+  "commercial-cctv": "technician installing commercial CCTV security camera on building ceiling",
+  "data-cabling": "structured data cabling and patch panel in commercial communications cabinet",
+  "perimeter-security": "industrial perimeter security cameras protecting warehouse fence",
+  "door-entry-intercoms": "commercial video door entry panel at office reception entrance",
 };
 
 export const projectImagePrompts: string[] = [

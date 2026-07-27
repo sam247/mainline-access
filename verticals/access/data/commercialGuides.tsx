@@ -28,7 +28,7 @@ const hospitalGuide: AccessCommercialGuideDefinition = {
     "Practical guide for NHS trusts and private healthcare: access control, CCTV, audit trails, pharmacy and critical zones. How to specify and procure hospital security without blocking clinical flow.",
   intro:
     "This guide is for estates, security and IT leads planning or upgrading security in NHS and private hospitals across the UK. It explains what typically needs to be specified, which standards and operational constraints matter, and how to avoid common specification mistakes that delay handover or create compliance gaps.",
-  relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "security-system-integration"],
+  relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
   primaryServiceSlugForAreas: "access-control-systems",
   primaryCta: {
     heading: "Plan hospital security with a site-specific design",
@@ -46,11 +46,11 @@ const hospitalGuide: AccessCommercialGuideDefinition = {
             access control
           </Link>{" "}
           on staff, visitor and service routes,{" "}
-          <Link href={`${SERVICES_PATH}/commercial-cctv-installation`} className="text-primary hover:underline">
+          <Link href={`${SERVICES_PATH}/commercial-cctv`} className="text-primary hover:underline">
             CCTV
           </Link>{" "}
           in public, clinical support and high-risk areas, intruder signalling where required, and often{" "}
-          <Link href={`${SERVICES_PATH}/security-system-integration`} className="text-primary hover:underline">
+          <Link href={`${SERVICES_PATH}/security-upgrades`} className="text-primary hover:underline">
             integration
           </Link>{" "}
           with alarms, nurse call or building management so events are visible on one operational picture. Pharmacy, theatres, maternity, mental health and paediatric zones usually need tighter rules than general wards: time-based access, escorted visitor routes, and cameras placed to support incident review without capturing unnecessary clinical detail.
@@ -95,8 +95,8 @@ const dataCentreGuide: AccessCommercialGuideDefinition = {
     "How to design perimeter, access and CCTV for UK colocation and enterprise data centres: mantraps, PIDs, visitor audit, and avoiding weak links that fail customer or insurer scrutiny.",
   intro:
     "Written for operators, facilities managers and clients specifying colocation or enterprise data halls in the UK. It sets out how perimeter, access and surveillance layers fit together, what auditors and insurers typically look for, and where projects go wrong so you can brief contractors with clear, testable outcomes.",
-  relatedServiceSlugs: ["perimeter-security-systems", "access-control-systems", "ip-camera-systems"],
-  primaryServiceSlugForAreas: "perimeter-security-systems",
+  relatedServiceSlugs: ["perimeter-security", "access-control-systems", "commercial-cctv"],
+  primaryServiceSlugForAreas: "perimeter-security",
   primaryCta: {
     heading: "Specify perimeter and access as one programme",
     body: "We combine boundary detection, controlled entry and IP surveillance so your site stands up to customer audits and operational reality—not just drawing-board checklists.",
@@ -109,7 +109,7 @@ const dataCentreGuide: AccessCommercialGuideDefinition = {
       paragraphs: [
         <>
           A credible data centre security story starts at the boundary: fence or wall line, vehicle gates, and{" "}
-          <Link href={`${SERVICES_PATH}/perimeter-security-systems`} className="text-primary hover:underline">
+          <Link href={`${SERVICES_PATH}/perimeter-security`} className="text-primary hover:underline">
             perimeter intrusion detection
           </Link>{" "}
           or CCTV analytics that raise events to monitoring staff. Inside that, visitor and contractor routes are separated from white space through{" "}
@@ -117,7 +117,7 @@ const dataCentreGuide: AccessCommercialGuideDefinition = {
             access control
           </Link>{" "}
           —often including mantraps, interlocks, biometric or dual authentication for data hall entry, and strict rules for tailgating.{" "}
-          <Link href={`${SERVICES_PATH}/ip-camera-systems`} className="text-primary hover:underline">
+          <Link href={`${SERVICES_PATH}/commercial-cctv`} className="text-primary hover:underline">
             IP cameras
           </Link>{" "}
           cover approach paths, mantraps, corridors and loading areas with retention and export workflows that match your customer contracts.

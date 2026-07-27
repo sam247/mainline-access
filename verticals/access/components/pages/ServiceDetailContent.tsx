@@ -7,13 +7,12 @@ const serviceSymptomLinks: Record<string, { slug: string; path: string; title: s
   "access-control-systems": [
     { slug: "access-control-system-cost", path: "/access-problems/access-control-system-cost", title: "Access control system cost" },
   ],
-  "commercial-cctv-installation": [
+  "commercial-cctv": [
     { slug: "commercial-cctv-installation-cost", path: "/access-problems/commercial-cctv-installation-cost", title: "Commercial CCTV installation cost" },
     { slug: "how-many-cameras-for-commercial-building", path: "/access-problems/how-many-cameras-for-commercial-building", title: "How many cameras for commercial building" },
   ],
-  "ip-camera-systems": [
-    { slug: "commercial-cctv-installation-cost", path: "/access-problems/commercial-cctv-installation-cost", title: "CCTV and IP camera costs" },
-    { slug: "how-many-cameras-for-commercial-building", path: "/access-problems/how-many-cameras-for-commercial-building", title: "How many cameras do I need?" },
+  "door-entry-intercoms": [
+    { slug: "access-control-system-cost", path: "/access-problems/access-control-system-cost", title: "Access and entry system cost" },
   ],
 };
 
@@ -23,22 +22,23 @@ const serviceFaqs: Record<string, { question: string; answer: string }[]> = {
     { question: "Can you integrate with our existing system?", answer: "Yes. We integrate with major access and building management systems where possible and recommend upgrades when needed." },
     { question: "Do you offer maintenance?", answer: "Yes. We offer planned maintenance and 24/7 support for contract clients." },
   ],
-  "commercial-cctv-installation": [
+  "commercial-cctv": [
     { question: "How much does commercial CCTV cost?", answer: "Costs depend on camera count, resolution, recording and remote viewing. We quote after a site survey." },
     { question: "Do you provide remote viewing?", answer: "Yes. We configure secure remote viewing and can integrate with your existing network." },
-    { question: "What areas do you cover?", answer: "We install CCTV across London and the UK for commercial and public-sector sites." },
+    { question: "Is IP CCTV a separate service?", answer: "No. IP is the default technology within our Commercial CCTV Systems practice—not a separate L2 service." },
+    { question: "What areas do you cover?", answer: "We install CCTV across London, the M25 belt and the Home Counties for commercial and public-sector sites." },
   ],
-  "ip-camera-systems": [
-    { question: "What is the difference between IP and analogue CCTV?", answer: "IP cameras use your network and offer higher resolution, scalability and integration. We can specify the right option for your site." },
-    { question: "Can IP cameras work with our existing system?", answer: "Yes. We integrate IP cameras with existing NVRs, VMS and access control where compatible." },
+  "data-cabling": [
+    { question: "Do you certify structured cabling?", answer: "Yes. We install, test and certify Cat6/Cat6A and fibre runs and provide handover documentation." },
+    { question: "Do you install PoE for CCTV and access?", answer: "Yes. PoE infrastructure for cameras and readers is part of our Data Cabling pillar." },
   ],
-  "perimeter-security-systems": [
-    { question: "What types of perimeter detection do you install?", answer: "We install PIR, beam detection, fence sensors and CCTV for boundaries and outdoor areas, tailored to your site." },
-    { question: "Do you work with data centres?", answer: "Yes. We design and install perimeter and access security for data centres and critical sites." },
+  "perimeter-security": [
+    { question: "What types of perimeter detection do you install?", answer: "We install PIR, beam detection, fence sensors and boundary CCTV, plus gates, barriers and bollards tailored to your site." },
+    { question: "Do you cover vehicle access and gates?", answer: "Yes. Vehicle gates, barriers and turnstiles sit under Perimeter Security—not Access Control credentials." },
   ],
-  "security-system-integration": [
-    { question: "What can be integrated?", answer: "We integrate access control, CCTV, intruder alarms and monitoring into a single platform where appropriate." },
-    { question: "Do you support existing systems?", answer: "Yes. We work with major brands and open protocols to integrate or upgrade existing security." },
+  "door-entry-intercoms": [
+    { question: "How is door entry different from access control?", answer: "Door entry owns visitor calling and panels. Access Control owns credentials and permissions after the door decision." },
+    { question: "Do you install video and GSM intercoms?", answer: "Yes. We specify audio, video, GSM and wireless panels for commercial and multi-tenant sites." },
   ],
 };
 
@@ -69,7 +69,7 @@ export default function ServiceDetailContent({ service }: ServiceDetailContentPr
       firstCtaButtonText="Request Security Consultation"
       firstCtaButtonLink="/contact"
       secondCtaHeading="Get a Security Quote"
-      secondCtaBody="Contact us for a no-obligation quote or site survey. We'll assess your requirements and recommend access control, CCTV or integrated security options."
+      secondCtaBody="Contact us for a no-obligation quote or site survey. We'll assess your requirements and recommend access control, CCTV, door entry, perimeter or data cabling options."
       secondCtaButtonText="Request a Quote"
       overviewExtra={
         <>
@@ -79,11 +79,11 @@ export default function ServiceDetailContent({ service }: ServiceDetailContentPr
               href={`${partnerBaseUrl}${partnerTopographicalSurveyPath}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
+              className="text-primary underline-offset-4 hover:underline"
             >
               topographical survey
             </a>{" "}
-            before installation begins.
+            before detailed design.
           </p>
         </>
       }

@@ -77,21 +77,21 @@ const SERVICE_HUB_TITLE_TEMPLATES: Record<string, Record<string, MetaVariantPair
       "Access Control Systems - Secure Entry & Clear Quotes",
       "Access Control Systems - Reliable Security & Fast Surveys",
     ],
-    "commercial-cctv-installation": [
-      "Commercial CCTV Installation - Reliable Coverage & Fast Surveys",
-      "Commercial CCTV Installation - Clear Imaging & Trusted Installers",
+    "commercial-cctv": [
+      "Commercial CCTV Systems - Reliable Coverage & Fast Surveys",
+      "Commercial CCTV Systems - Clear Imaging & Trusted Installers",
     ],
-    "ip-camera-systems": [
-      "IP Camera Systems - Clear Coverage & Reliable Installers",
-      "IP Camera Systems - Smart Security & Fast Surveys",
+    "data-cabling": [
+      "Data Cabling - Structured Networks & Clear Quotes",
+      "Data Cabling - Certified Installs & Fast Surveys",
     ],
-    "perimeter-security-systems": [
-      "Perimeter Security Systems - Stronger Protection & Clear Quotes",
-      "Perimeter Security Systems - Reliable Detection & Fast Surveys",
+    "perimeter-security": [
+      "Perimeter Security - Stronger Protection & Clear Quotes",
+      "Perimeter Security - Reliable Detection & Fast Surveys",
     ],
-    "security-system-integration": [
-      "Security System Integration - Joined-Up Control & Clear Quotes",
-      "Security System Integration - Faster Response & Trusted Specialists",
+    "door-entry-intercoms": [
+      "Door Entry & Intercom Systems - Clear Quotes & Fast Surveys",
+      "Door Entry Systems - Visitor Panels & Trusted Installers",
     ],
   },
   groundworks: {

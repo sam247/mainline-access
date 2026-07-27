@@ -19,7 +19,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "Network and phone cabling",
       "Server room and comms cabinet",
     ],
-    relatedServiceSlugs: ["ip-camera-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv"],
     ctaText: "Request a data cabling survey and quote. We design for IT and security in one coordinated install.",
   },
   {
@@ -40,7 +40,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "Data and voice convergence",
       "Security and IT on same infrastructure",
     ],
-    relatedServiceSlugs: ["ip-camera-systems", "security-system-integration", "access-control-systems"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv", "access-control-systems"],
     ctaText: "Request a structured cabling survey and quote. We design for data, voice and security.",
   },
   {
@@ -61,7 +61,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "Server room and comms",
       "Multi-site and campus",
     ],
-    relatedServiceSlugs: ["ip-camera-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv"],
     ctaText: "Request a commercial network cabling survey and quote. We specify for LAN and security systems.",
   },
   {
@@ -82,7 +82,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "Access control readers",
       "Phone and data convergence",
     ],
-    relatedServiceSlugs: ["ip-camera-systems", "access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv", "access-control-systems"],
     ctaText: "Request a Cat6 cabling survey and quote. We install for IT and security with testing and documentation.",
   },
   {
@@ -103,7 +103,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "Long runs for IP cameras or access",
       "High-bandwidth and future expansion",
     ],
-    relatedServiceSlugs: ["ip-camera-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv"],
     ctaText: "Request a fibre optic cabling survey and quote. We design for backbone and long-run requirements.",
   },
   {
@@ -124,7 +124,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "Intruder alarm and detection",
       "Integrated security and IT",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv", "access-control-systems"],
     ctaText: "Request a security system cabling survey and quote. We design for CCTV, access and alarms.",
   },
   {
@@ -145,7 +145,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "CCTV and access control",
       "Single cabling solution for IT and security",
     ],
-    relatedServiceSlugs: ["ip-camera-systems", "commercial-cctv-installation", "access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv", "access-control-systems"],
     ctaText: "Request a commercial data cabling survey and quote. We design for network, phone and security.",
   },
   {
@@ -166,7 +166,7 @@ export const dataCablingTopics: ProgrammaticTopic[] = [
       "PoE and network design",
       "Integration with existing cabling",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["data-cabling", "commercial-cctv"],
     ctaText: "Request a CCTV cabling survey and quote. We design for power, data and camera layout.",
   },
 ];

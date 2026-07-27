@@ -10,7 +10,7 @@ export const accessProblems: ProblemData[] = [
       "We carry out a site survey and specify a system to match your requirements and budget. Options range from standalone door controllers to fully integrated systems with audit trails and remote management. We provide fixed-price quotes after the survey.",
     whenToCall:
       "Call a professional when you are planning a new installation, upgrade or expansion. Early specification helps avoid costly changes later and ensures compatibility with existing security or building systems.",
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaMessage:
       "For a tailored access control quote and design, request a security consultation. We survey your site and provide a fixed-price proposal.",
   },
@@ -23,7 +23,7 @@ export const accessProblems: ProblemData[] = [
       "We specify and install CCTV systems to match your coverage and budget. We can integrate with existing recorders or access control and provide remote viewing and retention to suit your needs. Quotes are provided after a site survey.",
     whenToCall:
       "Call a professional when you need a new system, additional cameras or an upgrade. A site survey ensures correct placement and avoids under- or over-specification.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage:
       "For a commercial CCTV quote, request a security consultation. We survey your site and recommend camera positions and equipment.",
   },
@@ -36,7 +36,7 @@ export const accessProblems: ProblemData[] = [
       "We carry out a site survey and recommend camera count, positions and specification. We take into account blind spots, lighting, recording retention and any integration with access control. You receive a clear proposal with coverage plan and fixed price.",
     whenToCall:
       "Call a professional when planning a new system or extension. A survey ensures you get the right coverage without over- or under-specifying.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage:
       "To determine how many cameras your commercial building needs, request a security consultation. We survey your site and provide a coverage plan and quote.",
   },

@@ -16,12 +16,12 @@ interface L4StrikingDistanceTarget {
 }
 
 const TARGETS: Record<string, L4StrikingDistanceTarget> = {
-  "commercial-cctv-installation/teddington": {
-    serviceSlug: "commercial-cctv-installation",
+  "commercial-cctv/teddington": {
+    serviceSlug: "commercial-cctv",
     locationSlug: "teddington",
-    serviceTitle: "Commercial CCTV Installation",
+    serviceTitle: "Commercial CCTV Systems",
     locationName: "Teddington",
-    metaTitleOverride: "Commercial CCTV Installation Teddington - Reliable Coverage & Faster Response",
+    metaTitleOverride: "Commercial CCTV Systems Teddington - Reliable Coverage & Faster Response",
     introOverride:
       "Commercial CCTV installation in Teddington is usually commissioned when a site needs clearer coverage, stronger incident evidence, or an upgrade from ageing analogue equipment. We help businesses define the right camera layout, recording approach, and installation scope before budget is committed.",
     supplementalSections: [
@@ -76,12 +76,12 @@ const TARGETS: Record<string, L4StrikingDistanceTarget> = {
       },
     ],
   },
-  "security-system-integration/stevenage": {
-    serviceSlug: "security-system-integration",
+  "commercial-cctv/stevenage": {
+    serviceSlug: "commercial-cctv",
     locationSlug: "stevenage",
-    serviceTitle: "Security System Integration",
+    serviceTitle: "Commercial CCTV Systems",
     locationName: "Stevenage",
-    metaTitleOverride: "Security System Integration Stevenage - Joined-Up Control & Safer Operations",
+    metaTitleOverride: "Commercial CCTV Systems Stevenage - Joined-Up Coverage & Clear Quotes",
     introOverride:
       "Security system integration in Stevenage is most valuable when CCTV, access control, alarms, or intercoms are working in isolation and slowing down response. We help sites create a joined-up setup that improves visibility, reduces manual work, and makes security events easier to manage.",
     supplementalSections: [

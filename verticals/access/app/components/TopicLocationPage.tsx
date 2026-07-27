@@ -28,10 +28,11 @@ export function TopicLocationPage({
   });
   const semanticRelatedSlugs = [
     ...topic.relatedServiceSlugs,
-    "commercial-cctv-installation",
+    "commercial-cctv",
     "access-control-systems",
-    "perimeter-security-systems",
-    "ip-camera-systems",
+    "perimeter-security",
+    "data-cabling",
+    "door-entry-intercoms",
   ];
   const relatedServiceLinks = Array.from(new Set(semanticRelatedSlugs))
     .map((slug) => TOPIC_PAGE_SERVICES.find((service) => service.slug === slug))

@@ -5,124 +5,130 @@ import { accessControlGuidesPages } from "@/data/accessControlGuides";
 import { perimeterSecurityGuidesPages } from "@/data/perimeterSecurityGuides";
 import { dataCablingGuidesPages } from "@/data/dataCablingGuides";
 import { securityUpgradesGuidesPages } from "@/data/securityUpgradesGuides";
+import { doorEntryGuidesPages } from "@/data/doorEntryGuides";
 
-// Services data
+// Five commercial pillars — see AGENTS.md §3.2 (ownership + commercial-service-first).
 export const services = [
   {
     id: "access-control-systems",
     slug: "access-control-systems",
     title: "Access Control Systems",
     titleSingular: "Access Control System",
-    shortDescription: "Professional access control design, installation and maintenance for commercial and public-sector sites.",
-    description: "We design and install access control systems for offices, hospitals, data centres, warehouses and commercial buildings. From door entry and keypads to biometrics and integrated building management, we deliver solutions that secure premises and streamline access for staff and visitors.",
+    shortDescription: "Credential-based access design, installation and maintenance for commercial and public-sector sites.",
+    description:
+      "We design and install access control systems for offices, hospitals, data centres, warehouses and commercial buildings. From card and fob readers to biometrics and multi-site permissions, we secure who can enter after the door decision—while visitor calling and entry panels sit under Door Entry, and vehicle gates under Perimeter.",
     benefits: [
-      "Tailored to your site and risk profile",
-      "Integration with CCTV and alarm systems",
+      "Tailored credentials and permissions for your risk profile",
       "Audit trails and reporting",
       "Scalable for multi-site and future expansion",
-      "Ongoing support and maintenance"
+      "Works alongside CCTV, Door Entry and cabling",
+      "Ongoing support and maintenance",
     ],
     process: [
       "Site survey and requirements review",
       "System design and specification",
       "Installation and commissioning",
       "Staff training and handover",
-      "Ongoing maintenance and support"
+      "Ongoing maintenance and support",
     ],
-    icon: "Lock"
+    icon: "Lock",
   },
   {
-    id: "commercial-cctv-installation",
-    slug: "commercial-cctv-installation",
-    title: "Commercial CCTV Installation",
-    titleSingular: "Commercial CCTV Installation",
-    shortDescription: "HD and IP CCTV systems for monitoring, evidence and remote viewing.",
-    description: "Our commercial CCTV installation service covers HD and IP camera systems for retail, offices, industrial sites and public buildings. We specify, install and maintain systems that meet your surveillance needs and comply with relevant standards.",
+    id: "commercial-cctv",
+    slug: "commercial-cctv",
+    title: "Commercial CCTV Systems",
+    titleSingular: "Commercial CCTV System",
+    shortDescription: "Commercial video surveillance systems—design, install, maintain, upgrade and monitor.",
+    description:
+      "Our commercial CCTV systems practice covers HD and IP camera systems for retail, offices, industrial sites and public buildings. We specify, install, maintain and upgrade systems for surveillance, recording, remote viewing and analytics—with IP as the default technology, not a separate service.",
     benefits: [
       "HD and 4K options with remote viewing",
       "Recording, playback and export for evidence",
-      "Integration with access control",
+      "Analytics and monitoring where specified",
       "Indoor and outdoor coverage",
-      "Maintenance and upgrades"
+      "Maintenance, repairs and upgrades",
     ],
     process: [
       "Site survey and camera placement design",
       "Equipment selection and quote",
-      "Installation and cabling",
+      "Installation and commissioning",
       "Configuration and remote access setup",
-      "Training and documentation"
+      "Training, documentation and ongoing support",
     ],
-    icon: "Camera"
+    icon: "Camera",
   },
   {
-    id: "ip-camera-systems",
-    slug: "ip-camera-systems",
-    title: "IP Camera Systems",
-    titleSingular: "IP Camera System",
-    shortDescription: "Network-based IP camera systems for scalable, high-quality surveillance.",
-    description: "IP camera systems provide high-resolution video over your network with flexible recording, analytics and integration options. We design and install IP-based systems for single sites and multi-site estates.",
+    id: "data-cabling",
+    slug: "data-cabling",
+    title: "Data Cabling",
+    titleSingular: "Data Cabling",
+    shortDescription: "Structured cabling, fibre, PoE and cabinets for commercial security and IT networks.",
+    description:
+      "We design and install the physical network infrastructure that security and IT systems rely on: Cat5e/Cat6/Cat6A, fibre, PoE, patch panels, communications cabinets, testing and certification. Cameras, readers and intercoms consume this plant—they do not own it.",
     benefits: [
-      "High resolution and scalability",
-      "Network-based recording and storage",
-      "Integration with VMS and access control",
-      "Remote viewing and management",
-      "Future-proof and expandable"
+      "Standards-based structured and fibre cabling",
+      "PoE infrastructure sized for security loads",
+      "Cabinet installs, tidy-ups and backbone runs",
+      "Testing and certification handover",
+      "Supports CCTV, access, door entry and IT",
     ],
     process: [
-      "Network and bandwidth assessment",
-      "Camera and NVR/VMS specification",
-      "Installation and network configuration",
-      "Recording and retention setup",
-      "Handover and support"
+      "Survey of routes, cabinets and power budget",
+      "Cable and PoE specification",
+      "Installation, labelling and containment",
+      "Testing and certification",
+      "Documentation and handover",
     ],
-    icon: "Video"
+    icon: "Network",
   },
   {
-    id: "perimeter-security-systems",
-    slug: "perimeter-security-systems",
-    title: "Perimeter Security Systems",
-    titleSingular: "Perimeter Security System",
-    shortDescription: "Perimeter intrusion detection and surveillance for boundaries and outdoor areas.",
-    description: "We design and install perimeter security systems including PIR, beam detection, fence sensors and CCTV for boundaries, yards and external areas. Ideal for data centres, warehouses, hospitals and commercial sites.",
+    id: "perimeter-security",
+    slug: "perimeter-security",
+    title: "Perimeter Security",
+    titleSingular: "Perimeter Security",
+    shortDescription: "Boundary and vehicle-access security—gates, barriers, detection and site edges.",
+    description:
+      "We design and install perimeter security for boundaries, yards and vehicle access: gates, barriers, bollards, turnstiles, speed gates, PIR/beam/fence detection and supporting surveillance at the boundary. Door credentials stay under Access Control; visitor panels under Door Entry.",
     benefits: [
-      "Early detection of intrusion",
-      "Reduced false alarms with smart detection",
-      "Integration with CCTV and access control",
-      "Suitable for harsh outdoor environments",
-      "Compliance with site requirements"
+      "Vehicle and boundary control hardware",
+      "Early intrusion detection",
+      "Works with CCTV and access permissions",
+      "Suitable for outdoor and industrial sites",
+      "Compliance with site requirements",
     ],
     process: [
       "Perimeter survey and risk assessment",
-      "Detection and camera specification",
+      "Detection and barrier specification",
       "Installation and commissioning",
-      "Integration with control room or VMS",
-      "Testing and handover"
+      "Integration with monitoring or VMS",
+      "Testing and handover",
     ],
-    icon: "Shield"
+    icon: "Shield",
   },
   {
-    id: "security-system-integration",
-    slug: "security-system-integration",
-    title: "Security System Integration",
-    titleSingular: "Security System Integration",
-    shortDescription: "Unified security platforms linking access, CCTV, alarms and monitoring.",
-    description: "We integrate access control, CCTV, intruder alarms and monitoring into a single platform where appropriate. Integration improves visibility, reduces response times and simplifies management for facilities and security teams.",
+    id: "door-entry-intercoms",
+    slug: "door-entry-intercoms",
+    title: "Door Entry & Intercom Systems",
+    titleSingular: "Door Entry & Intercom System",
+    shortDescription: "Visitor entry panels and intercoms for commercial and multi-tenant sites.",
+    description:
+      "We design and install door entry and intercom systems for reception, multi-tenant and office entry: audio, video, GSM and wireless panels that handle external communication with a visitor. Access Control owns authentication and credentials after the entry decision.",
     benefits: [
-      "Single platform for access, CCTV and alarms",
-      "Unified reporting and audit trails",
-      "Faster response to incidents",
-      "Easier management and training",
-      "Scalable and upgradeable"
+      "Audio, video, GSM and wireless entry panels",
+      "Reception and multi-tenant calling systems",
+      "Clear hand-off to access credentials",
+      "Repairs, maintenance and upgrades",
+      "Works with cabling and CCTV where needed",
     ],
     process: [
-      "Audit of existing systems",
-      "Integration design and specification",
-      "Installation and configuration",
-      "Testing and commissioning",
-      "Training and documentation"
+      "Entry points and visitor flow review",
+      "Panel and handset specification",
+      "Installation and commissioning",
+      "Integration with locks/access where required",
+      "Training and ongoing support",
     ],
-    icon: "Network"
-  }
+    icon: "Video",
+  },
 ];
 
 // Locations: single source of truth in engine; do not redefine in verticals.
@@ -337,6 +343,13 @@ export const hubPages: HubData[] = [
     subtitle: "Analogue to IP CCTV, analytics and system upgrades.",
     metaDescription: "Security upgrade guides: analogue to IP CCTV, analytics and system upgrades. Commercial security from Mainline Access.",
   },
+  {
+    category: "door-entry-guides",
+    basePath: "/door-entry-guides",
+    title: "Door Entry Guides",
+    subtitle: "Visitor panels, intercoms and commercial door entry systems.",
+    metaDescription: "Door entry guides: video and audio intercoms, GSM panels, multi-tenant entry. Commercial door entry from Mainline Access.",
+  },
 ];
 
 function problemDataToInfoPageData(p: { slug: string; title: string; causes: string; howFixed: string; whenToCall: string; ctaMessage: string; relatedServiceSlugs: string[] }): InfoPageData {
@@ -367,6 +380,8 @@ export const getCategoryPages = (category: string): InfoPageData[] => {
       return dataCablingGuidesPages;
     case "security-upgrades":
       return securityUpgradesGuidesPages;
+    case "door-entry-guides":
+      return doorEntryGuidesPages;
     default:
       return [];
   }
@@ -376,11 +391,11 @@ export const getHubData = (category: string): HubData | undefined =>
   hubPages.find((h) => h.category === category);
 
 const ACCESS_SERVICE_TO_TOPIC_CATEGORIES: Record<string, string[]> = {
-  "commercial-cctv-installation": ["cctv-problems", "cctv-guides", "data-cabling-guides"],
-  "ip-camera-systems": ["cctv-guides", "data-cabling-guides", "security-upgrades"],
-  "access-control-systems": ["access-control-guides", "data-cabling-guides"],
-  "perimeter-security-systems": ["perimeter-security-guides", "cctv-guides"],
-  "security-system-integration": ["access-control-guides", "cctv-guides", "security-upgrades"],
+  "access-control-systems": ["access-control-guides", "door-entry-guides", "data-cabling-guides"],
+  "commercial-cctv": ["cctv-problems", "cctv-guides", "security-upgrades"],
+  "data-cabling": ["data-cabling-guides", "cctv-guides"],
+  "perimeter-security": ["perimeter-security-guides", "cctv-guides"],
+  "door-entry-intercoms": ["door-entry-guides", "access-control-guides"],
 };
 
 const MAX_TOPIC_LINKS = 6;
@@ -405,28 +420,30 @@ export function getRelevantTopicsForService(serviceSlug: string): { title: strin
 
 export const categoryImages: Record<string, string> = {
   "access-control-systems": "access-control-systems",
-  "commercial-cctv-installation": "commercial-cctv-installation",
-  "ip-camera-systems": "ip-camera-systems",
-  "perimeter-security-systems": "perimeter-security-systems",
-  "security-system-integration": "security-system-integration",
-  "cctv-problems": "commercial-cctv-installation",
-  "cctv-guides": "commercial-cctv-installation",
+  "commercial-cctv": "commercial-cctv",
+  "data-cabling": "data-cabling",
+  "perimeter-security": "perimeter-security",
+  "door-entry-intercoms": "door-entry-intercoms",
+  "cctv-problems": "commercial-cctv",
+  "cctv-guides": "commercial-cctv",
   "access-control-guides": "access-control-systems",
-  "perimeter-security-guides": "perimeter-security-systems",
-  "data-cabling-guides": "commercial-cctv-installation",
-  "security-upgrades": "commercial-cctv-installation",
+  "perimeter-security-guides": "perimeter-security",
+  "data-cabling-guides": "data-cabling",
+  "security-upgrades": "commercial-cctv",
+  "door-entry-guides": "door-entry-intercoms",
 };
 
 export const categoryAltText: Record<string, string> = {
   "access-control-systems": "Access control system installation for commercial premises",
-  "commercial-cctv-installation": "Commercial CCTV installation",
-  "ip-camera-systems": "IP camera system for surveillance",
-  "perimeter-security-systems": "Perimeter security systems",
-  "security-system-integration": "Integrated security system",
+  "commercial-cctv": "Commercial CCTV systems installation",
+  "data-cabling": "Data cabling and structured network installation",
+  "perimeter-security": "Perimeter security systems",
+  "door-entry-intercoms": "Door entry and intercom systems",
   "cctv-problems": "CCTV problems and solutions",
   "cctv-guides": "CCTV planning and installation guides",
   "access-control-guides": "Access control guides",
   "perimeter-security-guides": "Perimeter security guides",
   "data-cabling-guides": "Data cabling for security systems",
   "security-upgrades": "Security system upgrades",
+  "door-entry-guides": "Door entry and intercom guides",
 };

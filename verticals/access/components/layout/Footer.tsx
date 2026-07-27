@@ -76,6 +76,11 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link href="/door-entry-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
+                  Door Entry Guides
+                </Link>
+              </li>
+              <li>
                 <Link href="/data-cabling-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
                   Data Cabling Guides
                 </Link>

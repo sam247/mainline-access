@@ -10,7 +10,7 @@ export const accessControlGuidesPages: InfoPageData[] = [
     diagnosis: "We assess your entry points and traffic (pedestrian vs vehicle), then specify readers, locks or gate hardware and any integration with CCTV or intercom. We provide a single system where possible.",
     resolution: "We install and commission door and gate access control with one credential system where required. Training and documentation are included so you can manage users and permissions.",
     ctaText: "Need access control for doors or gates? We survey your site and propose a solution.",
-    relatedServices: ["access-control-systems", "perimeter-security-systems", "security-system-integration"],
+    relatedServices: ["access-control-systems", "perimeter-security"],
     relatedPages: [
       { slug: "card-vs-biometric-access", category: "access-control-guides", title: "Card vs biometric access" },
     ],
@@ -24,7 +24,7 @@ export const accessControlGuidesPages: InfoPageData[] = [
     diagnosis: "We discuss your security level, user groups and any compliance requirements, then recommend card, biometric or hybrid. We can phase rollout (e.g. cards first, biometric for critical areas).",
     resolution: "We install the chosen reader types, configure user groups and permissions, and train your team on adding and removing users. We support cloud and on-premise management platforms.",
     ctaText: "Choosing between card and biometric access? We can recommend and install the right option.",
-    relatedServices: ["access-control-systems", "security-system-integration"],
+    relatedServices: ["access-control-systems"],
     relatedPages: [
       { slug: "door-vs-gate-access-control", category: "access-control-guides", title: "Door vs gate access control" },
     ],

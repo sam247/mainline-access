@@ -4,10 +4,10 @@ const DEFAULT_HERO_SERVICE_SLUG = "access-control-systems";
 
 export const serviceImages: Record<string, string> = {
   "access-control-systems": `${base}/services/access-control-systems.jpg`,
-  "commercial-cctv-installation": `${base}/services/commercial-cctv-installation.jpg`,
-  "ip-camera-systems": `${base}/services/ip-camera-systems.jpg`,
-  "perimeter-security-systems": `${base}/services/perimeter-security-systems.jpg`,
-  "security-system-integration": `${base}/services/security-system-integration.jpg`,
+  "commercial-cctv": `${base}/services/commercial-cctv.jpg`,
+  "data-cabling": `${base}/services/data-cabling.jpg`,
+  "perimeter-security": `${base}/services/perimeter-security.jpg`,
+  "door-entry-intercoms": `${base}/services/door-entry-intercoms.jpg`,
 };
 
 const projectImagePaths = [

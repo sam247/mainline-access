@@ -19,7 +19,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Gate and staff access",
       "High-value or restricted storage",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "perimeter-security-systems"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv", "perimeter-security"],
     ctaText: "Request a warehouse security survey and quote. We design access, CCTV and perimeter for logistics sites.",
   },
   {
@@ -40,7 +40,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Staff and back-of-house access",
       "Multi-site central management",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv", "access-control-systems"],
     ctaText: "Request a retail security survey and quote. We design for single and multi-site retail.",
   },
   {
@@ -61,7 +61,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Out-of-hours and weekend access",
       "Multi-tenant or landlord reporting",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request an office security survey and quote. We design access and CCTV for commercial buildings.",
   },
   {
@@ -82,7 +82,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Gates and perimeter",
       "Restricted or high-value zones",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "access-control-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security", "access-control-systems"],
     ctaText: "Request an industrial security survey and quote. We specify for harsh environments and full site coverage.",
   },
   {
@@ -103,7 +103,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Pharmacy and IT restricted zones",
       "Out-of-hours and incident response",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a hospital security survey and quote. We design for healthcare compliance and operational needs.",
   },
   {
@@ -124,7 +124,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Data hall and external surveillance",
       "Integration with BMS or NOC",
     ],
-    relatedServiceSlugs: ["perimeter-security-systems", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["perimeter-security", "access-control-systems", "commercial-cctv"],
     ctaText: "Request a data centre security survey and quote. We design for perimeter, access and compliance.",
   },
   {
@@ -145,7 +145,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Staff rooms and restricted zones",
       "Grounds and perimeter",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a school security survey and quote. We design for safeguarding and daily operations.",
   },
   {
@@ -166,7 +166,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Driver and staff access",
       "Multi-depot visibility",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "perimeter-security-systems"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv", "perimeter-security"],
     ctaText: "Request a logistics security survey and quote. We design for depots, hubs and distribution.",
   },
   {
@@ -187,7 +187,7 @@ export const sectorSecurityTopics: ProgrammaticTopic[] = [
       "Multi-storey and surface parks",
       "Integration with building access",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv", "access-control-systems"],
     ctaText: "Request a car park security survey and quote. We design CCTV and access for vehicle and pedestrian areas.",
   },
 ];

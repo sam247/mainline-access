@@ -14,10 +14,12 @@ function categorisePages(category: string) {
   const perimeterCategories = ["perimeter-security-guides"];
   const dataCablingCategories = ["data-cabling-guides"];
   const upgradeCategories = ["security-upgrades"];
+  const doorEntryCategories = ["door-entry-guides"];
   const allCategories = [
     { label: "CCTV Troubleshooting", cats: cctvProblemCategories },
     { label: "CCTV Guides", cats: cctvGuideCategories },
     { label: "Access Control Guides", cats: accessControlCategories },
+    { label: "Door Entry Guides", cats: doorEntryCategories },
     { label: "Perimeter Security", cats: perimeterCategories },
     { label: "Data Cabling", cats: dataCablingCategories },
     { label: "Security Upgrades", cats: upgradeCategories },
@@ -44,7 +46,7 @@ export default function HubPageContent({ category }: HubPageContentProps) {
   if (!hub || pages.length === 0) return null;
 
   const keyServices = services.filter((s) =>
-    ["access-control-systems", "commercial-cctv-installation", "ip-camera-systems", "perimeter-security-systems", "security-system-integration"].includes(s.slug)
+    ["access-control-systems", "commercial-cctv", "data-cabling", "perimeter-security", "door-entry-intercoms"].includes(s.slug)
   );
   const heroImage = serviceImages[categoryImages[category] || "access-control-systems"];
   const heroAlt = categoryAltText[category] || `${hub.title} - access and security services`;

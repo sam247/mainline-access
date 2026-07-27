@@ -10,7 +10,7 @@ export const securityUpgradesGuidesPages: InfoPageData[] = [
     diagnosis: "We assess your current cameras, cabling and recorder and recommend a full or phased upgrade. We can reuse some cabling or plan new runs for IP and PoE.",
     resolution: "We install new IP cameras and NVR (or hybrid), configure recording and remote access, and decommission old equipment. We train your team on the new system.",
     ctaText: "Ready to upgrade to IP CCTV? We can propose a phased or full upgrade.",
-    relatedServices: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["commercial-cctv"],
     relatedPages: [
       { slug: "security-system-analytics-upgrade", category: "security-upgrades", title: "Security system analytics upgrade" },
     ],
@@ -24,7 +24,7 @@ export const securityUpgradesGuidesPages: InfoPageData[] = [
     diagnosis: "We review your cameras and VMS and recommend which analytics are available and useful for your site. We can enable built-in analytics or add dedicated analytics modules.",
     resolution: "We configure and tune analytics, set rules and alerts, and train your team on using the new features. We ensure analytics are aligned with your operational needs.",
     ctaText: "Want analytics on your CCTV? We can enable and configure them on your system.",
-    relatedServices: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["commercial-cctv"],
     relatedPages: [
       { slug: "analogue-to-ip-cctv-upgrade", category: "security-upgrades", title: "Analogue to IP CCTV upgrade" },
     ],

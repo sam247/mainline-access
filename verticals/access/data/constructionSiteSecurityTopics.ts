@@ -19,7 +19,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Plant and machinery areas",
       "Progress and safety monitoring",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "access-control-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security", "access-control-systems"],
     ctaText: "Request a construction site CCTV survey and quote. We specify for temporary or permanent installation.",
   },
   {
@@ -40,7 +40,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Plant and vehicle compounds",
       "Boundary and perimeter",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security"],
     ctaText: "Request a site security camera survey and quote. We design for construction and development sites.",
   },
   {
@@ -61,7 +61,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Vacant or mothballed sites",
       "Pop-up or temporary facilities",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "access-control-systems", "perimeter-security-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "access-control-systems", "perimeter-security"],
     ctaText: "Request a temporary security system survey and quote. We specify for project duration and site constraints.",
   },
   {
@@ -82,7 +82,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Access points and gate areas",
       "High-value or restricted zones",
     ],
-    relatedServiceSlugs: ["perimeter-security-systems", "commercial-cctv-installation", "access-control-systems"],
+    relatedServiceSlugs: ["perimeter-security", "commercial-cctv", "access-control-systems"],
     ctaText: "Request a construction perimeter security survey and quote. We design for boundary and site conditions.",
   },
   {
@@ -103,7 +103,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Storage and plant compounds",
       "Restricted or high-value areas",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a site access control survey and quote. We design for construction sites and contractor management.",
   },
   {
@@ -124,7 +124,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Large or changing site layouts",
       "Quick deployment without cabling",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security"],
     ctaText: "Request a mobile CCTV tower survey and quote. We specify for relocatable, site-ready coverage.",
   },
   {
@@ -145,7 +145,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Progress and safety review",
       "Evidence for incidents or insurance",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "security-system-integration", "perimeter-security-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security"],
     ctaText: "Request a construction site monitoring survey and quote. We design for remote viewing and optional response.",
   },
   {
@@ -166,7 +166,7 @@ export const constructionSiteSecurityTopics: ProgrammaticTopic[] = [
       "Compound entry cabins",
       "Restricted or high-value cabin areas",
     ],
-    relatedServiceSlugs: ["access-control-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a site cabin security survey and quote. We specify access and CCTV for cabins and compounds.",
   },
 ];

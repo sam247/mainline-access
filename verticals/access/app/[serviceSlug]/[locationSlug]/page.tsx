@@ -75,34 +75,34 @@ function trimSidebarBullet(input: string, maxWords = 8) {
 
 const RELATED_SERVICE_SLUGS_BY_SERVICE: Record<string, string[]> = {
   "access-control-systems": [
-    "commercial-cctv-installation",
-    "security-system-integration",
-    "ip-camera-systems",
-    "perimeter-security-systems",
+    "door-entry-intercoms",
+    "commercial-cctv",
+    "data-cabling",
+    "perimeter-security",
   ],
-  "commercial-cctv-installation": [
-    "ip-camera-systems",
+  "commercial-cctv": [
+    "data-cabling",
     "access-control-systems",
-    "security-system-integration",
-    "perimeter-security-systems",
+    "perimeter-security",
+    "door-entry-intercoms",
   ],
-  "ip-camera-systems": [
-    "commercial-cctv-installation",
-    "security-system-integration",
+  "data-cabling": [
+    "commercial-cctv",
     "access-control-systems",
-    "perimeter-security-systems",
+    "door-entry-intercoms",
+    "perimeter-security",
   ],
-  "perimeter-security-systems": [
-    "commercial-cctv-installation",
-    "security-system-integration",
+  "perimeter-security": [
+    "commercial-cctv",
     "access-control-systems",
-    "ip-camera-systems",
+    "data-cabling",
+    "door-entry-intercoms",
   ],
-  "security-system-integration": [
+  "door-entry-intercoms": [
     "access-control-systems",
-    "commercial-cctv-installation",
-    "ip-camera-systems",
-    "perimeter-security-systems",
+    "data-cabling",
+    "commercial-cctv",
+    "perimeter-security",
   ],
 };
 

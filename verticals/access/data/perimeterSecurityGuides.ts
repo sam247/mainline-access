@@ -10,7 +10,7 @@ export const perimeterSecurityGuidesPages: InfoPageData[] = [
     diagnosis: "We survey your boundary, access points and risk level, then recommend detection types and camera positions. We allow for false-alarm reduction and integration with your existing systems.",
     resolution: "We install detection and CCTV as specified, integrate with your control room or VMS, and commission and test so that alerts are reliable and actionable.",
     ctaText: "Need perimeter detection? We design and install systems for boundaries and outdoor areas.",
-    relatedServices: ["perimeter-security-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServices: ["perimeter-security", "commercial-cctv"],
     relatedPages: [
       { slug: "cctv-and-perimeter-integration", category: "perimeter-security-guides", title: "CCTV and perimeter integration" },
     ],
@@ -24,7 +24,7 @@ export const perimeterSecurityGuidesPages: InfoPageData[] = [
     diagnosis: "We review your detection and CCTV setup and recommend integration (e.g. VMS rules, alarm inputs, PTZ presets). We ensure alarms and footage are linked so operators can verify and act quickly.",
     resolution: "We configure the VMS and detection so that perimeter alarms bring up the right cameras and recordings. We train your team on using the integrated system.",
     ctaText: "Want CCTV to work with your perimeter detection? We can integrate and commission.",
-    relatedServices: ["perimeter-security-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServices: ["perimeter-security", "commercial-cctv"],
     relatedPages: [
       { slug: "perimeter-detection-types", category: "perimeter-security-guides", title: "Perimeter detection types" },
     ],

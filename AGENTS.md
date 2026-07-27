@@ -151,13 +151,24 @@ Exports `verticalConfig` (VerticalConfig): baseUrl, siteName, companyInfo, locat
 
 ### 3.2 Access
 
-- **Service slugs (5):** access-control-systems, commercial-cctv-installation, ip-camera-systems, perimeter-security-systems, security-system-integration.
-- **Topic hubs:** basePaths `/cctv-problems`, `/cctv-guides`, `/access-control-guides`, `/perimeter-security-guides`, `/data-cabling-guides`, `/security-upgrades`. Each has index and `[slug]` topic pages.
-- **Topic datasets:** cctvProblems, cctvGuidesPages, accessControlGuidesPages, perimeterSecurityGuidesPages, dataCablingGuidesPages, securityUpgradesGuidesPages; also industries and accessProblems (separate routes).
-- **Programmatic topics (Phase 4):** 45 topics in `data/programmaticTopics/`; **10** are used for topic × location (L5): route slugs in `TOPIC_LOCATION_SLUGS` (e.g. cctv-installation, warehouse-cctv-systems, door-access-control, data-cabling-installation) mapped to programmatic topic slugs via `ROUTE_SLUG_TO_TOPIC_SLUG`.
-- **Routes:** L2, L3, L4; L5 via same `[serviceSlug]/[locationSlug]` route (first segment: topic slug or service slug). Sitemap: **segmented** (index + sitemap-services, sitemap-service-locations, sitemap-topics, sitemap-topic-locations).
-- **Approximate page counts:** 5 × 100 = 500 service×location; 10 × 100 = 1,000 topic×location; hub and topic pages; total static + L2 + L3 + L4 + L5.
-- **getRelevantTopicsForService:** Maps Access service slugs to cctv/access/perimeter/data-cabling categories; returns 4–6 links; Access can pass `relatedTopicsSectionTitle` e.g. "Security advice for businesses in {location}".
+- **Service slugs (5 pillars):** `access-control-systems`, `commercial-cctv`, `data-cabling`, `perimeter-security`, `door-entry-intercoms`.
+- **Display titles:** Access Control Systems; Commercial CCTV Systems; Data Cabling; Perimeter Security; Door Entry & Intercom Systems (nav shorthand: Door Entry Systems).
+- **Retired L2 (301):** `commercial-cctv-installation` → `commercial-cctv`; `ip-camera-systems` → `commercial-cctv`; `perimeter-security-systems` → `perimeter-security`; `security-system-integration` → `/security-upgrades`. Exact `/cctv-installation` → `/commercial-cctv`.
+- **Pillar ownership (permanent):**
+  - **Access Control** — credentials, readers, authentication, permissions (who can enter).
+  - **Door Entry** — visitor communication, entry panels, intercoms (external call with a visitor).
+  - **Perimeter** — vehicle access, gates, barriers, bollards, turnstiles, speed gates, perimeter detection.
+  - **Commercial CCTV Systems** — surveillance, recording, monitoring, analytics (IP is technology, not a separate L2).
+  - **Data Cabling** — structured/fibre plant, PoE, cabinets, testing, certification.
+- **One primary owner per page** — every L2/L3/L4/L5/industry/blog page has exactly one primary pillar; cross-links are allowed; dual-primary `relatedServiceSlugs` are not.
+- **Commercial service first:** before any new L2, evaluate (1) addition to an existing pillar → (2) supporting topic → (3) industry page. New L2 only if it cannot naturally fit; exceptionally rare; requires commercial demand, content depth, and GSC evidence. Do not create separate services for ANPR, turnstiles, biometrics, etc.
+- **Construction** — industry packaging (`/industries/construction-site-security`), not an L2 service in this phase.
+- **Topic hubs:** `/cctv-problems`, `/cctv-guides`, `/access-control-guides`, `/door-entry-guides`, `/perimeter-security-guides`, `/data-cabling-guides`, `/security-upgrades`.
+- **Topic datasets:** cctvProblems, cctvGuidesPages, accessControlGuidesPages, doorEntryGuidesPages, perimeterSecurityGuidesPages, dataCablingGuidesPages, securityUpgradesGuidesPages; also industries and accessProblems.
+- **Programmatic topics:** datasets under `data/`; **9** L5 route slugs in `TOPIC_LOCATION_SLUGS` (must not overlap service slugs — e.g. L2 `commercial-cctv` ≠ L5 `commercial-cctv-systems`; L2 `data-cabling` ≠ L5 `data-cabling-installation`). Gate L5 (`gate-access-control`) primary = Perimeter.
+- **Routes:** L2, L3, L4, L5 via `[serviceSlug]/[locationSlug]`. Sitemap: segmented.
+- **Approximate page counts:** 5 × 150 ≈ 750 service×location; 9 × 150 ≈ 1,350 topic×location; plus hubs/topics.
+- **getRelevantTopicsForService:** Maps each pillar to topic hub categories; returns 4–6 real L3 links.
 
 ### 3.3 Groundworks
 
@@ -170,7 +181,7 @@ Exports `verticalConfig` (VerticalConfig): baseUrl, siteName, companyInfo, locat
 
 ### 3.4 Service × location generation
 
-- **URL pattern:** `/{serviceSlug}/{locationSlug}` (e.g. `/commercial-cctv-installation/richmond`, `/drain-collapse-repair/london`).
+- **URL pattern:** `/{serviceSlug}/{locationSlug}` (e.g. `/commercial-cctv/richmond`, `/access-control-systems/london`).
 - **Data:** `services` from vertical `lib/data.ts`; `locations` from `engine/data/locations.ts` (imported or re-exported by the vertical).
 - **Page component:** Engine `LocationPage`; vertical’s `app/[serviceSlug]/[locationSlug]/page.tsx` fetches service, location, sameAreaLocations, nearbyLocations, localFaqs, otherServices, and calls `getRelevantTopicsForService(service.slug)` to pass `relatedTopicLinks` (and optional title/intro).
 - **generateStaticParams:** Returns `services.flatMap(s => locations.map(l => ({ serviceSlug: s.slug, locationSlug: l.id })))` (and in Access, appends topic×location params from `getTopicLocationStaticParams(locations)`).
@@ -377,6 +388,7 @@ Agents **must** follow these rules to avoid architecture drift:
 8. **Sitemap coverage:** All public URLs that should be indexed must appear in the vertical’s sitemap(s). For Access/Groundworks, use the segmented sitemaps; do not drop segments or reintroduce a single monolithic sitemap without updating the index.
 9. **Engine is vertical-agnostic.** Do not put vertical-specific URLs, topic lists, or content in the engine. Vertical-specific logic belongs in the vertical’s `lib/` or `data/`.
 10. **Config and company info:** Use `verticalConfig` and vertical `companyInfo` for site name, base URL, and contact; do not hardcode these in the engine.
+11. **Access commercial service first:** On Access, every new capability must be evaluated as (1) addition to an existing L2 pillar, (2) supporting topic, or (3) industry page before proposing a new L2. New L2 services must be exceptionally rare and backed by commercial demand, content depth, and GSC evidence. See §3.2 ownership rules.
 
 For Access and Groundworks, use the segmented sitemap architecture (sitemap index plus topic-aware child sitemaps). Surveys currently uses a single `app/sitemap.ts`. Additional sitemaps such as `sitemap-topic-locations.xml` may be added when a vertical introduces topic × location pages.
 

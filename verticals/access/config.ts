@@ -16,11 +16,11 @@ export const partnerBaseUrl = getMainlineDivisionBaseUrl("surveys");
 export const partnerTopographicalSurveyPath = "/services/topographical-survey";
 
 const serviceTypesBySlug: Record<string, string[]> = {
-  "access-control-systems": ["Card and fob access", "Keypad entry", "Biometric readers", "Intercom and video entry", "Integration with building systems"],
-  "commercial-cctv-installation": ["Fixed and PTZ cameras", "Indoor and outdoor", "NVR and cloud recording", "Remote viewing and analytics"],
-  "ip-camera-systems": ["PoE and wireless IP cameras", "4K and megapixel", "VMS integration", "Edge and cloud recording"],
-  "perimeter-security-systems": ["PIR and beam detection", "Fence and boundary sensors", "Outdoor CCTV", "Alarm and monitoring integration"],
-  "security-system-integration": ["Access with CCTV", "Single platform monitoring", "Intruder and fire integration", "BMS and legacy system integration"],
+  "access-control-systems": ["Card and fob access", "Keypad entry", "Biometric readers", "Multi-site permissions", "Integration with building systems"],
+  "commercial-cctv": ["Fixed and PTZ cameras", "Indoor and outdoor", "NVR and cloud recording", "Remote viewing and analytics", "IP as default technology"],
+  "data-cabling": ["Cat6 / Cat6A structured cabling", "Fibre backbone", "PoE infrastructure", "Cabinets and patch panels", "Testing and certification"],
+  "perimeter-security": ["Gates and barriers", "Bollards and turnstiles", "PIR and beam detection", "Fence and boundary sensors", "Vehicle access control"],
+  "door-entry-intercoms": ["Video door entry", "Audio and GSM intercoms", "Reception visitor panels", "Multi-tenant directories", "Repairs and upgrades"],
 };
 
 export const verticalConfig: VerticalConfig = {

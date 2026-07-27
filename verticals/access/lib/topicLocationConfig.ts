@@ -85,7 +85,7 @@ export const TOPIC_HUB_PATH: Record<string, string> = {
   "office-cctv-installation": "/cctv-guides",
   "warehouse-cctv-installation": "/cctv-guides",
   "door-access-control-installation": "/access-control-guides",
-  "gate-access-control": "/access-control-guides",
+  "gate-access-control": "/perimeter-security-guides",
   "construction-perimeter-security": "/perimeter-security-guides",
   "logistics-security-systems": "/cctv-guides",
   "data-cabling-installation": "/data-cabling-guides",
@@ -95,7 +95,7 @@ export const TOPIC_HUB_PATH: Record<string, string> = {
 
 /** Services to list under "Security services in {location}". */
 export const TOPIC_PAGE_SERVICES = services.filter((s) =>
-  ["commercial-cctv-installation", "access-control-systems", "perimeter-security-systems", "ip-camera-systems"].includes(s.slug)
+  ["commercial-cctv", "access-control-systems", "perimeter-security", "data-cabling", "door-entry-intercoms"].includes(s.slug)
 );
 
 export function getTopicLocationStaticParams(locations: Location[]) {

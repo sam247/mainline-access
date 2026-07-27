@@ -22,7 +22,7 @@ type RelatedLink = {
 };
 
 const PREFERRED_LOCATION_IDS = ["london", "watford", "slough", "milton-keynes"] as const;
-const PREFERRED_SERVICE_SLUGS = ["access-control-systems", "commercial-cctv-installation", "perimeter-security-systems", "security-system-integration"] as const;
+const PREFERRED_SERVICE_SLUGS = ["access-control-systems", "commercial-cctv", "perimeter-security", "data-cabling", "door-entry-intercoms"] as const;
 
 function getOrderedLocations() {
   const selected = new Set<string>();

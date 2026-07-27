@@ -38,7 +38,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "This kind of job usually starts when an entry point still operates but the control, reporting, or hardware reliability no longer matches how the building is being used day to day.",
     ],
     relatedServicesSection: [
-      "For comparable front-door upgrades, start with [access control systems in London](/access-control-systems/london), then compare [security system integration in London](/security-system-integration/london) if the entrance needs to tie back into wider site security.",
+      "For comparable front-door upgrades, start with [access control systems in London](/access-control-systems/london), then compare [security system integration in London](/security-upgrades) if the entrance needs to tie back into wider site security.",
     ],
     equipmentOrMethod: "reader and controller replacement with evening commissioning",
     timeTaken: "one out-of-hours install window",
@@ -62,7 +62,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "The aim was to improve evidence capture without turning the install into a disruptive rewiring exercise across occupied space.",
     ],
     solution: [
-      "We completed [commercial CCTV installation in Richmond](/commercial-cctv-installation/richmond) with camera positions focused on the rear gate, loading area, and lane approach rather than simply adding more devices for the sake of it.",
+      "We completed [commercial CCTV installation in Richmond](/commercial-cctv/richmond) with camera positions focused on the rear gate, loading area, and lane approach rather than simply adding more devices for the sake of it.",
       "The routeing used the cleanest available cable path through the service area so the system could be commissioned in one pass without reopening finishes elsewhere.",
     ],
     outcome: [
@@ -72,7 +72,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "This sort of work is usually needed when a site already has some CCTV but the practical risk sits in a rear lane, yard, or delivery zone that the existing layout never covered properly.",
     ],
     relatedServicesSection: [
-      "For similar rear-access coverage, compare [commercial CCTV installation in Richmond](/commercial-cctv-installation/richmond) with [IP camera systems in Richmond](/ip-camera-systems/richmond) if the client needs wider network-based expansion.",
+      "For similar rear-access coverage, compare [commercial CCTV installation in Richmond](/commercial-cctv/richmond) with [IP camera systems in Richmond](/commercial-cctv/richmond) if the client needs wider network-based expansion.",
     ],
     equipmentOrMethod: "targeted rear-yard camera installation",
     timeTaken: "one install day with same-day setup",
@@ -96,7 +96,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "The job also needed to account for high-level mounting and the network path back to recording.",
     ],
     solution: [
-      "We rolled out [IP camera systems in Chiswick](/ip-camera-systems/chiswick) with the new coverage planned around the operational choke points rather than a like-for-like device swap. Install sequencing was split around the warehouse routine so high-level work could be done safely without blocking active aisles for long periods.",
+      "We rolled out [IP camera systems in Chiswick](/commercial-cctv/chiswick) with the new coverage planned around the operational choke points rather than a like-for-like device swap. Install sequencing was split around the warehouse routine so high-level work could be done safely without blocking active aisles for long periods.",
       "That approach improved image quality and gave the client a cleaner path into future system expansion.",
     ],
     outcome: [
@@ -106,7 +106,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "An upgrade like this is usually needed when legacy CCTV is still running but the image quality, playback reliability, or expansion options no longer fit the way the site operates.",
     ],
     relatedServicesSection: [
-      "For similar upgrades, start with [IP camera systems in Chiswick](/ip-camera-systems/chiswick), then review [security system integration in Chiswick](/security-system-integration/chiswick) if access and alarms also need to be tied in.",
+      "For similar upgrades, start with [IP camera systems in Chiswick](/commercial-cctv/chiswick), then review [security system integration in Chiswick](/security-upgrades) if access and alarms also need to be tied in.",
     ],
     equipmentOrMethod: "high-level IP camera replacement and commissioning",
     timeTaken: "phased install across one operational day",
@@ -130,7 +130,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "Because this was a critical site, the works also needed tight change control and staged commissioning.",
     ],
     solution: [
-      "We delivered [perimeter security systems in Wimbledon](/perimeter-security-systems/wimbledon) work by tightening the detection layout and aligning the cameras with the actual alert zones rather than relying on the older generic coverage pattern.",
+      "We delivered [perimeter security systems in Wimbledon](/perimeter-security/wimbledon) work by tightening the detection layout and aligning the cameras with the actual alert zones rather than relying on the older generic coverage pattern.",
       "Commissioning and walk tests were carried out in controlled evening windows so the site team could sign off the response logic before the system was handed back.",
     ],
     outcome: [
@@ -140,7 +140,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "This kind of upgrade usually comes up when a site already has perimeter kit in place but the real-world alerting and camera response no longer line up well enough for operational use.",
     ],
     relatedServicesSection: [
-      "For similar boundary upgrades, compare [perimeter security systems in Wimbledon](/perimeter-security-systems/wimbledon) with [commercial CCTV installation in Wimbledon](/commercial-cctv-installation/wimbledon) if the visual coverage also needs redesign.",
+      "For similar boundary upgrades, compare [perimeter security systems in Wimbledon](/perimeter-security/wimbledon) with [commercial CCTV installation in Wimbledon](/commercial-cctv/wimbledon) if the visual coverage also needs redesign.",
     ],
     equipmentOrMethod: "perimeter detection realignment and night testing",
     timeTaken: "staged evening commissioning",
@@ -164,7 +164,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "That meant the migration had to be staged carefully so live security coverage stayed intact while the new workflow came online.",
     ],
     solution: [
-      "We delivered [security system integration in Kingston](/security-system-integration/kingston) by auditing the existing estate, mapping the practical event flows, and bringing the core monitoring and access events into a more unified operating pattern.",
+      "We delivered [security system integration in Kingston](/security-upgrades) by auditing the existing estate, mapping the practical event flows, and bringing the core monitoring and access events into a more unified operating pattern.",
       "The switchover was staged so the control team could keep working while the new integrated processes were tested building by building.",
     ],
     outcome: [
@@ -174,7 +174,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "Integration projects like this are usually needed when separate security platforms have become an operational drag rather than a technical asset, especially across estates with multiple entrances or buildings.",
     ],
     relatedServicesSection: [
-      "For similar estate-wide upgrades, start with [security system integration in Kingston](/security-system-integration/kingston), then review [access control systems in Kingston](/access-control-systems/kingston) if door control also needs renewing during the same programme.",
+      "For similar estate-wide upgrades, start with [security system integration in Kingston](/security-upgrades), then review [access control systems in Kingston](/access-control-systems/kingston) if door control also needs renewing during the same programme.",
     ],
     equipmentOrMethod: "phased system audit, integration, and staged handover",
     timeTaken: "a phased programme without control-room downtime",
@@ -208,7 +208,7 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
       "Contained access control jobs like this are often needed where secondary entrances or side passages have become a weak point simply because they were never given the same control as the main entry.",
     ],
     relatedServicesSection: [
-      "For similar secondary-door work, compare [access control systems in Fulham](/access-control-systems/fulham) with [security system integration in Fulham](/security-system-integration/fulham) if the new door needs to feed events back into wider monitoring.",
+      "For similar secondary-door work, compare [access control systems in Fulham](/access-control-systems/fulham) with [security system integration in Fulham](/security-upgrades) if the new door needs to feed events back into wider monitoring.",
     ],
     equipmentOrMethod: "compact side-entrance access hardware and live commissioning",
     timeTaken: "one contained site visit",

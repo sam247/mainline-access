@@ -20,7 +20,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Warehouses: loading bays, yard, perimeter",
       "Industrial: plant floors, gates, external areas",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaText: "Request a security survey and fixed-price quote for commercial CCTV installation.",
   },
   {
@@ -41,7 +41,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Internal storage and picking areas",
       "Reception and staff entrances",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "access-control-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security", "access-control-systems"],
     ctaText: "Get a warehouse CCTV survey and quote. We cover loading bays, yard and perimeter.",
   },
   {
@@ -62,7 +62,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Shop floor and entrances",
       "Back-of-house and staff areas",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaText: "Request a retail CCTV survey and quote. We design for till, stock and entrance coverage.",
   },
   {
@@ -83,7 +83,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Out-of-hours and weekend coverage",
       "Multi-tenant or landlord reporting",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv", "access-control-systems"],
     ctaText: "Request an office CCTV survey and quote. We cover reception, corridors and common areas.",
   },
   {
@@ -104,7 +104,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Gates and perimeter",
       "High-value or restricted zones",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "access-control-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security", "access-control-systems"],
     ctaText: "Request an industrial CCTV survey and quote. We specify for harsh environments and full site coverage.",
   },
   {
@@ -125,7 +125,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Perimeter and number-plate capture",
       "Multi-site centralised viewing",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaText: "Request a survey for HD or 4K CCTV. We specify resolution, storage and coverage to match your needs.",
   },
   {
@@ -146,7 +146,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Out-of-hours delivery recording",
       "Integration with dock or gate systems",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "access-control-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security", "access-control-systems"],
     ctaText: "Request a loading bay CCTV survey and quote. We design coverage for docks and approach areas.",
   },
   {
@@ -167,7 +167,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Management and facilities remote access",
       "Integration with alarm response or ARC",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaText: "Request a survey for CCTV with remote viewing. We set up secure access for live and recorded footage.",
   },
   {
@@ -188,7 +188,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Yard and loading areas",
       "External doors and gates",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "perimeter-security-systems", "ip-camera-systems"],
+    relatedServiceSlugs: ["commercial-cctv", "perimeter-security"],
     ctaText: "Request an outdoor CCTV survey and quote. We specify for weather, night performance and full external coverage.",
   },
   {
@@ -209,7 +209,7 @@ export const cctvInstallationTopics: ProgrammaticTopic[] = [
       "Logistics and distribution networks",
       "Central security or operations team",
     ],
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaText: "Request a multi-site CCTV survey and quote. We design for centralised viewing and scalable rollout.",
   },
 ];

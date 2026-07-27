@@ -12,21 +12,21 @@ const ACCESS_L4_TITLE_TEMPLATES: Record<AccessServiceSlug, [string, string]> = {
     `Access Control Systems {location} - Secure Entry & Clear Quotes`,
     `Access Control Systems {location} - Reliable Security & Fast Surveys`,
   ],
-  "commercial-cctv-installation": [
-    `Commercial CCTV Installation {location} - Reliable Coverage & Fast Surveys`,
-    `Commercial CCTV Installation {location} - Clear Imaging & Trusted Installers`,
+  "commercial-cctv": [
+    `Commercial CCTV Systems {location} - Reliable Coverage & Fast Surveys`,
+    `Commercial CCTV Systems {location} - Clear Imaging & Trusted Installers`,
   ],
-  "ip-camera-systems": [
-    `IP Camera Systems {location} - Clear Coverage & Reliable Installers`,
-    `IP Camera Systems {location} - Smart Security & Fast Surveys`,
+  "data-cabling": [
+    `Data Cabling {location} - Structured Networks & Clear Quotes`,
+    `Data Cabling {location} - Certified Installs & Fast Surveys`,
   ],
-  "perimeter-security-systems": [
-    `Perimeter Security Systems {location} - Stronger Protection & Clear Quotes`,
-    `Perimeter Security Systems {location} - Reliable Detection & Fast Surveys`,
+  "perimeter-security": [
+    `Perimeter Security {location} - Stronger Protection & Clear Quotes`,
+    `Perimeter Security {location} - Reliable Detection & Fast Surveys`,
   ],
-  "security-system-integration": [
-    `Security System Integration {location} - Joined-Up Control & Clear Quotes`,
-    `Security System Integration {location} - Faster Response & Trusted Specialists`,
+  "door-entry-intercoms": [
+    `Door Entry & Intercom Systems {location} - Clear Quotes & Fast Surveys`,
+    `Door Entry Systems {location} - Visitor Panels & Trusted Installers`,
   ],
 };
 

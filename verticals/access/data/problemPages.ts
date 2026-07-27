@@ -20,7 +20,7 @@ const addedAccessProblemPages: AccessProblemPage[] = [
       "We assess entry points, define role-based access policy, and implement controlled access with reporting so teams can monitor and enforce site security.",
     whenToCall:
       "Call when key control is inconsistent, access logs are missing, or incident concerns are rising around restricted areas.",
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems"],
     ctaMessage: "Concerned about unauthorised access? Request a site review and access-control upgrade plan.",
     quickChecks: "List uncontrolled doors, shared credentials, and areas lacking audit visibility.",
     seriousSigns:
@@ -40,13 +40,13 @@ const addedAccessProblemPages: AccessProblemPage[] = [
       "We complete a coverage audit, redesign camera positioning/specification, and implement upgrades with tested visibility across critical paths.",
     whenToCall:
       "Call when incidents are missed on footage, key zones are not visible, or image quality is inadequate for review.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage: "Need stronger CCTV coverage? Book a coverage survey and camera redesign plan.",
     quickChecks: "Map no-view areas and review whether camera views still align with current movement routes.",
     seriousSigns:
       "Escalate urgently when incident footage is unusable, no record exists for key entry points, or coverage loss affects compliance.",
-    primaryServiceSlug: "commercial-cctv-installation",
-    primaryServiceLabel: "Commercial CCTV installation",
+    primaryServiceSlug: "commercial-cctv",
+    primaryServiceLabel: "Commercial CCTV systems",
     hub: "cctv-problems",
   },
   {
@@ -60,13 +60,13 @@ const addedAccessProblemPages: AccessProblemPage[] = [
       "We identify blind zones, optimise camera type and placement, and verify improved visibility with walk-through testing.",
     whenToCall:
       "Call when high-risk routes, loading zones, or perimeter transitions are not fully visible in live or recorded views.",
-    relatedServiceSlugs: ["ip-camera-systems", "commercial-cctv-installation", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage: "Blind spots creating risk? Arrange a camera layout review and close visibility gaps.",
     quickChecks: "List incident-prone zones with weak coverage and note lighting conditions by time window.",
     seriousSigns:
       "Urgency increases when repeated events occur in unmonitored zones or where incident reconstruction is impossible.",
-    primaryServiceSlug: "ip-camera-systems",
-    primaryServiceLabel: "IP camera systems",
+    primaryServiceSlug: "commercial-cctv",
+    primaryServiceLabel: "Commercial CCTV systems",
     hub: "cctv-problems",
   },
   {
@@ -80,7 +80,7 @@ const addedAccessProblemPages: AccessProblemPage[] = [
       "We assess current infrastructure, define upgrade path, and deliver staged replacement or integration to improve resilience and control without avoidable disruption.",
     whenToCall:
       "Call when failures are recurring, reporting is limited, or expansion plans require role-based control and modern integration.",
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration"],
+    relatedServiceSlugs: ["access-control-systems"],
     ctaMessage: "Legacy access system holding operations back? Book an upgrade assessment.",
     quickChecks: "Track outages, unsupported components, and areas where user permissions cannot be controlled reliably.",
     seriousSigns:
@@ -100,20 +100,20 @@ const addedAccessProblemPages: AccessProblemPage[] = [
       "We unify core security systems, improve event correlation, and implement an incident-ready operational model with clear escalation routes.",
     whenToCall:
       "Call when near misses are increasing, incident response is slow, or multiple systems exist without integrated control.",
-    relatedServiceSlugs: ["security-system-integration", "perimeter-security-systems", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["perimeter-security", "commercial-cctv"],
     ctaMessage: "High breach concern? Request an integrated security review and response plan.",
     quickChecks: "Review incident logs, response times, and where event handoff between systems fails.",
     seriousSigns:
       "Urgent intervention is needed when repeated near misses occur or when incident response cannot establish reliable evidence trails.",
-    primaryServiceSlug: "security-system-integration",
-    primaryServiceLabel: "Security system integration",
+    primaryServiceSlug: "commercial-cctv",
+    primaryServiceLabel: "Commercial CCTV systems",
     hub: "access-problems",
   },
 ];
 
 const toPrimary = (p: ProblemData, hub: "cctv-problems" | "access-problems"): AccessProblemPage => ({
   ...p,
-  primaryServiceSlug: p.relatedServiceSlugs[0] ?? "security-system-integration",
+  primaryServiceSlug: p.relatedServiceSlugs[0] ?? "commercial-cctv",
   primaryServiceLabel: "Security service",
   hub,
 });

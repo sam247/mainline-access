@@ -10,7 +10,7 @@ export const cctvProblems: ProblemData[] = [
       "We carry out a coverage survey and recommend camera positions, lens types and angles to eliminate blind spots. We can add or relocate cameras and adjust mounting height and angle. Post-installation we verify coverage with a walk-through test.",
     whenToCall:
       "Call when planning a new system, after a missed incident, or when layout changes have created new blind spots. A site survey identifies gaps and the most cost-effective fix.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage:
       "To fix CCTV blind spots, request a coverage survey. We identify gaps and recommend camera positions and equipment.",
   },
@@ -23,7 +23,7 @@ export const cctvProblems: ProblemData[] = [
       "We assess the site lighting and camera specification, then recommend upgrades such as cameras with better IR range, correct mounting to avoid backlight, or supplementary lighting where needed. We can replace or reposition cameras and tune settings.",
     whenToCall:
       "Call when night footage is too dark, washed out or unusable for evidence. Upgrading key cameras or adding lighting often resolves the issue without replacing the whole system.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage:
       "For better night vision, we can survey your site and recommend camera upgrades or lighting improvements.",
   },
@@ -36,7 +36,7 @@ export const cctvProblems: ProblemData[] = [
       "We review your recording settings, retention requirements and storage capacity. We can add or replace hard drives, reduce retention or resolution where appropriate, or recommend a dedicated NVR with larger capacity. We also set up alerts for low disk space.",
     whenToCall:
       "Call when the recorder is constantly full, overwriting too soon, or when you have added cameras and need more capacity. We size storage to match your retention and camera count.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage:
       "Running out of CCTV storage? We can expand capacity or optimise settings to match your retention needs.",
   },
@@ -49,7 +49,7 @@ export const cctvProblems: ProblemData[] = [
       "We configure remote access securely: we set up port forwarding or VPN where appropriate, configure the NVR and router, and test viewing from outside the network. We use secure methods and avoid leaving unnecessary ports open.",
     whenToCall:
       "Call when you cannot view cameras from another location or when remote access has stopped working after a router or network change. We diagnose and restore secure access.",
-    relatedServiceSlugs: ["commercial-cctv-installation", "ip-camera-systems", "security-system-integration"],
+    relatedServiceSlugs: ["commercial-cctv"],
     ctaMessage:
       "Need reliable remote access to your CCTV? We configure and test secure remote viewing for your system.",
   },

@@ -25,8 +25,8 @@ const definitions: ScenarioArticleDefinition[] = [
     whenNeededSummary:
       "This type of buying decision matters when the existing door still works but control, reporting, or user management no longer match the way the site actually operates.",
     relatedServiceLinks: [
-      { href: "/security-system-integration/london", label: "security system integration in London" },
-      { href: "/commercial-cctv-installation/london", label: "commercial CCTV installation in London" },
+      { href: "/security-upgrades", label: "security system upgrades" },
+      { href: "/commercial-cctv/london", label: "commercial CCTV systems in London" },
     ],
     guideLink: { href: "/access-control-guides/card-vs-biometric-access", label: "card access vs biometric access" },
     projectLink: { href: "/projects/office-door-access-control-london", label: "access control upgrade for central London office entrance" },
@@ -39,8 +39,8 @@ const definitions: ScenarioArticleDefinition[] = [
     image: "/images/blog/cctv-vs-ip-cameras.jpg",
     category: "CCTV",
     intent: "decision-making",
-    serviceSlug: "ip-camera-systems",
-    serviceTitle: "IP Camera Systems",
+    serviceSlug: "commercial-cctv",
+    serviceTitle: "Commercial CCTV Systems",
     locationId: "chiswick",
     locationName: "Chiswick",
     propertyType: "warehouse with internal racking aisles",
@@ -49,14 +49,14 @@ const definitions: ScenarioArticleDefinition[] = [
     issueSummary:
       "The real decision on a warehouse upgrade is whether the site only needs refreshed coverage or whether the client has outgrown the older recording and playback setup entirely.",
     handledSummary:
-      "On this Chiswick site, the aisle coverage and evidence quality pushed the decision toward [IP camera systems in Chiswick](/ip-camera-systems/chiswick) rather than a like-for-like replacement. The point was to improve operational use, not just swap ageing devices.",
+      "On this Chiswick site, the aisle coverage and evidence quality pushed the decision toward [IP camera systems in Chiswick](/commercial-cctv/chiswick) rather than a like-for-like replacement. The point was to improve operational use, not just swap ageing devices.",
     resultSummary:
       "The site ended up with a more scalable platform and sharper operational coverage. That is the difference between an upgrade and a basic replacement programme.",
     whenNeededSummary:
       "This comparison is most useful when the existing CCTV still runs but no longer supports the way the site reviews incidents, tracks movement, or plans expansion.",
     relatedServiceLinks: [
-      { href: "/commercial-cctv-installation/chiswick", label: "commercial CCTV installation in Chiswick" },
-      { href: "/security-system-integration/chiswick", label: "security system integration in Chiswick" },
+      { href: "/commercial-cctv/chiswick", label: "commercial CCTV installation in Chiswick" },
+      { href: "/security-upgrades/chiswick", label: "security system integration in Chiswick" },
     ],
     guideLink: { href: "/cctv-guides/cctv-recording-and-retention", label: "CCTV recording and retention planning" },
     projectLink: { href: "/projects/chiswick-ip-camera-upgrade-warehouse", label: "IP camera upgrade for warehouse in Chiswick" },
@@ -69,8 +69,8 @@ const definitions: ScenarioArticleDefinition[] = [
     image: "/images/blog/hospital-security-requirements.jpg",
     category: "Healthcare",
     intent: "explanatory",
-    serviceSlug: "security-system-integration",
-    serviceTitle: "Security System Integration",
+    serviceSlug: "commercial-cctv",
+    serviceTitle: "Commercial CCTV Systems",
     locationId: "kingston",
     locationName: "Kingston",
     propertyType: "multi-building campus reception and estate",
@@ -79,14 +79,14 @@ const definitions: ScenarioArticleDefinition[] = [
     issueSummary:
       "Healthcare and campus-style sites become complex because they are rarely dealing with one entrance and one monitor. They are dealing with multiple workflows, event reviews, staff permissions, and continuity requirements across a live estate.",
     handledSummary:
-      "That is why [security system integration in Kingston](/security-system-integration/kingston) work on a campus-style environment has to start with workflow and event handling, not just cabling diagrams.",
+      "That is why [security system integration in Kingston](/security-upgrades/kingston) work on a campus-style environment has to start with workflow and event handling, not just cabling diagrams.",
     resultSummary:
       "Once the operator workflow becomes clearer, the wider security design usually improves with it. That is often the real operational gain on healthcare-style jobs.",
     whenNeededSummary:
       "This is most useful when an estate already has hardware in place but the real problem is how separate systems behave together in daily use.",
     relatedServiceLinks: [
       { href: "/access-control-systems/kingston", label: "access control systems in Kingston" },
-      { href: "/commercial-cctv-installation/kingston", label: "commercial CCTV installation in Kingston" },
+      { href: "/commercial-cctv/kingston", label: "commercial CCTV installation in Kingston" },
     ],
     guideLink: { href: "/access-control-guides/door-vs-gate-access-control", label: "choosing the right access-control route" },
     projectLink: { href: "/projects/kingston-integrated-security-platform-upgrade", label: "integrated security platform refresh for Kingston campus" },
@@ -99,8 +99,8 @@ const definitions: ScenarioArticleDefinition[] = [
     image: "/images/blog/perimeter-security-guide.jpg",
     category: "Perimeter",
     intent: "diagnostic",
-    serviceSlug: "perimeter-security-systems",
-    serviceTitle: "Perimeter Security Systems",
+    serviceSlug: "perimeter-security",
+    serviceTitle: "Perimeter Security",
     locationId: "wimbledon",
     locationName: "Wimbledon",
     propertyType: "data-centre-style facility boundary",
@@ -109,14 +109,14 @@ const definitions: ScenarioArticleDefinition[] = [
     issueSummary:
       "The warning sign on perimeter jobs is often not a complete system failure. It is inconsistent verification, nuisance events, and an alert pattern the control team no longer trusts.",
     handledSummary:
-      "That is why the practical response is to review the alert zones and the camera coverage together. On a site like this, [perimeter security systems in Wimbledon](/perimeter-security-systems/wimbledon) only improve the result when detection and visual confirmation are aligned.",
+      "That is why the practical response is to review the alert zones and the camera coverage together. On a site like this, [perimeter security systems in Wimbledon](/perimeter-security/wimbledon) only improve the result when detection and visual confirmation are aligned.",
     resultSummary:
       "The useful result is cleaner operational confidence, not just more hardware on the fence line. That is what separates a proper perimeter review from a device add-on exercise.",
     whenNeededSummary:
       "This guide matters when a site already has perimeter measures in place but the monitoring team can no longer trust what each alert actually means.",
     relatedServiceLinks: [
-      { href: "/commercial-cctv-installation/wimbledon", label: "commercial CCTV installation in Wimbledon" },
-      { href: "/security-system-integration/wimbledon", label: "security system integration in Wimbledon" },
+      { href: "/commercial-cctv/wimbledon", label: "commercial CCTV installation in Wimbledon" },
+      { href: "/security-upgrades/wimbledon", label: "security system integration in Wimbledon" },
     ],
     guideLink: { href: "/perimeter-security-guides/cctv-camera-placement-loading-bays-entrances", label: "camera placement around access points and loading areas" },
     projectLink: { href: "/projects/wimbledon-perimeter-detection-data-centre", label: "perimeter detection upgrade for Wimbledon data facility" },
@@ -126,11 +126,11 @@ const definitions: ScenarioArticleDefinition[] = [
     title: "Why Separate Security Systems Often Create More Work Than Value",
     excerpt: "An explanatory article showing why separate access and CCTV platforms often become an operator problem long before they become a technical failure.",
     date: "2023-12-01",
-    image: "/images/blog/security-system-integration.jpg",
+    image: "/images/blog/security-upgrades.jpg",
     category: "Integration",
     intent: "explanatory",
-    serviceSlug: "security-system-integration",
-    serviceTitle: "Security System Integration",
+    serviceSlug: "commercial-cctv",
+    serviceTitle: "Commercial CCTV Systems",
     locationId: "fulham",
     locationName: "Fulham",
     propertyType: "converted commercial unit with controlled secondary entrances",
@@ -139,14 +139,14 @@ const definitions: ScenarioArticleDefinition[] = [
     issueSummary:
       "Systems begin to lose value when operators have to switch platforms for routine events, permissions, and review tasks. The problem shows up in workflow before it shows up in hardware failure.",
     handledSummary:
-      "That is why an integration review needs to start with the day-to-day sequence of access events, video checks, and user management. On live sites, [security system integration in Fulham](/security-system-integration/fulham) is really about removing friction from those routines.",
+      "That is why an integration review needs to start with the day-to-day sequence of access events, video checks, and user management. On live sites, [security system integration in Fulham](/security-upgrades/fulham) is really about removing friction from those routines.",
     resultSummary:
       "Once the workflow is simplified, the security stack usually becomes easier to manage and easier to scale. That is the operational result clients actually notice.",
     whenNeededSummary:
       "This explanation is most useful where systems still function independently but the site team has begun to feel the daily inefficiency of keeping them separate.",
     relatedServiceLinks: [
       { href: "/access-control-systems/fulham", label: "access control systems in Fulham" },
-      { href: "/ip-camera-systems/fulham", label: "IP camera systems in Fulham" },
+      { href: "/commercial-cctv/fulham", label: "IP camera systems in Fulham" },
     ],
     guideLink: { href: "/cctv-guides/cctv-remote-viewing-setup", label: "remote viewing and system setup guidance" },
     projectLink: { href: "/projects/fulham-access-control-constrained-side-entrance", label: "constrained side-entrance access control in Fulham" },
@@ -159,8 +159,8 @@ const definitions: ScenarioArticleDefinition[] = [
     image: "/images/blog/commercial-cctv-compliance.jpg",
     category: "Compliance",
     intent: "diagnostic",
-    serviceSlug: "commercial-cctv-installation",
-    serviceTitle: "Commercial CCTV Installation",
+    serviceSlug: "commercial-cctv",
+    serviceTitle: "Commercial CCTV Systems",
     locationId: "richmond",
     locationName: "Richmond",
     propertyType: "service yard behind mixed-use premises",
@@ -169,14 +169,14 @@ const definitions: ScenarioArticleDefinition[] = [
     issueSummary:
       "The warning sign is often not the absence of cameras. It is the realisation that the risky part of the site sits in a blind spot, and the recordings are not actually useful when something needs reviewing.",
     handledSummary:
-      "That is why compliance and evidence questions need to be tied back to layout. On this kind of site, [commercial CCTV installation in Richmond](/commercial-cctv-installation/richmond) has to cover the actual movement routes that matter, not just the easiest mounting positions.",
+      "That is why compliance and evidence questions need to be tied back to layout. On this kind of site, [commercial CCTV installation in Richmond](/commercial-cctv/richmond) has to cover the actual movement routes that matter, not just the easiest mounting positions.",
     resultSummary:
       "The practical result is more usable evidence and a layout that better supports review, incident response, and day-to-day management of the rear access route.",
     whenNeededSummary:
       "This guide is most useful when a business already has CCTV but realises the coverage or recording quality still leaves operational gaps around deliveries, staff access, or rear-lane movement.",
     relatedServiceLinks: [
-      { href: "/ip-camera-systems/richmond", label: "IP camera systems in Richmond" },
-      { href: "/security-system-integration/richmond", label: "security system integration in Richmond" },
+      { href: "/commercial-cctv/richmond", label: "IP camera systems in Richmond" },
+      { href: "/security-upgrades/richmond", label: "security system integration in Richmond" },
     ],
     guideLink: { href: "/cctv-guides/cctv-planning-and-placement", label: "CCTV planning and placement" },
     projectLink: { href: "/projects/richmond-commercial-cctv-yard-coverage", label: "commercial CCTV coverage for service yard in Richmond" },

@@ -10,7 +10,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We plan cable routes from equipment locations to cameras and readers, specify cable type and PoE where appropriate, and allow for future expansion. We follow structured cabling standards.",
     resolution: "We install, label and test all cabling and provide test results. Cabling is documented so that future changes or faults are easy to trace.",
     ctaText: "Need cabling for CCTV or access control? We design and install structured cabling.",
-    relatedServices: ["commercial-cctv-installation", "ip-camera-systems", "access-control-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "poe-for-cctv-and-access", category: "data-cabling-guides", title: "PoE for CCTV and access" },
     ],
@@ -24,7 +24,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We calculate total power requirement for your cameras and readers and specify PoE switches and cabling. We allow for cable length and future additions.",
     resolution: "We install PoE switches and cabling so that cameras and readers are powered from the same cable as data. We test and document the installation.",
     ctaText: "Planning PoE for your CCTV or access system? We can specify and install the infrastructure.",
-    relatedServices: ["commercial-cctv-installation", "ip-camera-systems", "access-control-systems"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "structured-cabling-for-cctv", category: "data-cabling-guides", title: "Structured cabling for CCTV" },
     ],
@@ -38,7 +38,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We survey existing cabling and equipment, identify bottlenecks or non-standard runs, and recommend a structured design. We allow for power over Ethernet (PoE) and security systems where required.",
     resolution: "We install Cat6 or Cat6a cabling to a structured design, with labelled runs to patch panels and data cabinets. We test and certify and provide documentation for your records.",
     ctaText: "Need structured cabling for your office? We design and install commercial data cabling.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "data-cabling-multi-floor-offices", category: "data-cabling-guides", title: "Data Cabling for Multi-Floor Office Buildings" },
       { slug: "patch-panel-installation-network-organisation", category: "data-cabling-guides", title: "Patch Panel Installation and Network Organisation" },
@@ -54,7 +54,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We review your bandwidth needs, run lengths and environment (e.g. near power, machinery). We recommend Cat6 or Cat6a and cable grade (e.g. LSZH) to match the project.",
     resolution: "We supply and install Cat6 or Cat6a as specified, with appropriate patch panels and terminations. We test and certify to the relevant category and provide test results.",
     ctaText: "Choosing between Cat6 and Cat6a? We can specify and install the right cabling for your site.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "upgrading-legacy-cat5-network-cabling", category: "data-cabling-guides", title: "Upgrading Legacy Cat5 Network Cabling" },
       { slug: "data-cabling-standards-commercial-buildings", category: "data-cabling-guides", title: "Data Cabling Standards for Commercial Buildings" },
@@ -70,7 +70,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We assess run lengths, bandwidth requirements and environment. We recommend fibre for backbone or long links and copper where it is sufficient and more cost-effective.",
     resolution: "We install fibre and copper as required: fusion splicing, patch panels and certified testing. We document routes and leave capacity for future expansion where appropriate.",
     ctaText: "Need fibre or copper cabling specified? We design and install structured cabling for commercial premises.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "data-cabling-multi-floor-offices", category: "data-cabling-guides", title: "Data Cabling for Multi-Floor Office Buildings" },
       { slug: "server-room-network-cabling-layout", category: "data-cabling-guides", title: "Server Room Network Cabling Layout" },
@@ -86,7 +86,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We check power requirements per camera, total PoE budget, cable type and length. We identify underpowered switches or marginal runs and recommend upgrades or additional power where needed.",
     resolution: "We install Cat6/Cat6a cabling suitable for PoE, connect to PoE switches with adequate budget, and test power and data at each point. We document the installation for maintenance.",
     ctaText: "Planning PoE for your CCTV system? We specify and install cabling and PoE infrastructure.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "poe-for-cctv-and-access", category: "data-cabling-guides", title: "PoE for CCTV and access" },
       { slug: "cctv-network-cabling-best-practices", category: "data-cabling-guides", title: "CCTV Network Cabling Best Practices" },
@@ -102,7 +102,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We assess space, equipment count and growth. We specify cabinet size, patch panels, cable management and cooling (e.g. venting, fans) so the room remains manageable and reliable.",
     resolution: "We install the cabinet, patch panels and cable management, and terminate cabling in an organised way. We label ports and document the layout for future changes.",
     ctaText: "Need a data cabinet or server room layout? We design and install for small commercial premises.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "patch-panel-installation-network-organisation", category: "data-cabling-guides", title: "Patch Panel Installation and Network Organisation" },
       { slug: "server-room-network-cabling-layout", category: "data-cabling-guides", title: "Server Room Network Cabling Layout" },
@@ -118,7 +118,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We review existing cabling and equipment. We specify patch panel count and position, numbering scheme and cable management so that every port is identifiable and documented.",
     resolution: "We install patch panels, terminate cabling and label all ports. We provide a schedule or diagram showing which port serves which location or device.",
     ctaText: "Need patch panels and organised cabling? We install and document network cabling for commercial sites.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "data-cabinet-installation-server-rooms", category: "data-cabling-guides", title: "Data Cabinet Installation for Small Server Rooms" },
       { slug: "structured-cabling-installation-offices", category: "data-cabling-guides", title: "Structured Cabling Installation for Offices" },
@@ -134,7 +134,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We survey the building, camera positions and run lengths. We specify cable type (e.g. Cat6a for long PoE runs), containment and protection, and PoE switch placement to stay within budget and length limits.",
     resolution: "We install cabling in conduit or trunking where needed, terminate to patch panels and PoE switches, and test each run. We document runs and leave spare capacity for future cameras.",
     ctaText: "Need cabling for warehouse CCTV? We design and install network cabling for industrial and warehouse sites.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "poe-cabling-cctv-systems", category: "data-cabling-guides", title: "PoE Cabling for CCTV Systems" },
       { slug: "cctv-network-cabling-best-practices", category: "data-cabling-guides", title: "CCTV Network Cabling Best Practices" },
@@ -150,7 +150,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We review floor plans, existing risers and equipment locations. We design backbone and horizontal cabling, cabinet positions and cable routes in line with standards and fire regulations.",
     resolution: "We install riser and horizontal cabling, floor cabinets and patch panels. We test and certify and provide documentation showing the cabling hierarchy and port allocation.",
     ctaText: "Need data cabling across multiple floors? We design and install structured cabling for office buildings.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "structured-cabling-installation-offices", category: "data-cabling-guides", title: "Structured Cabling Installation for Offices" },
       { slug: "fibre-optic-vs-copper-network-cabling", category: "data-cabling-guides", title: "Fibre Optic vs Copper Network Cabling" },
@@ -166,7 +166,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We test existing cabling where possible and identify poor or marginal runs. We advise on full replacement vs. selective upgrade and plan the work to minimise disruption.",
     resolution: "We replace cabling with Cat6 or Cat6a as agreed, re-use containment where suitable, and terminate to patch panels. We test and certify and remove or label redundant cables.",
     ctaText: "Upgrading from Cat5? We can survey, specify and install Cat6/Cat6a cabling for your premises.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "cat6-vs-cat6a-network-cabling", category: "data-cabling-guides", title: "Cat6 vs Cat6a Network Cabling" },
       { slug: "retrofitting-network-cabling-older-buildings", category: "data-cabling-guides", title: "Retrofitting Network Cabling in Older Buildings" },
@@ -182,7 +182,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We work from floor plans and M&E drawings to design cabling routes, cabinet positions and containment. We specify cable type and capacity and agree interfaces with other trades.",
     resolution: "We install cabling during the fit-out phase, terminate to patch panels and document the installation. We test and certify and hand over as-built records for the building.",
     ctaText: "Installing cabling in a new build? We design and install structured cabling for new commercial buildings.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "data-cabling-standards-commercial-buildings", category: "data-cabling-guides", title: "Data Cabling Standards for Commercial Buildings" },
       { slug: "structured-cabling-installation-offices", category: "data-cabling-guides", title: "Structured Cabling Installation for Offices" },
@@ -198,7 +198,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We survey the building, identify possible routes and constraints. We propose surface trunking, flexible routing or targeted breakout where needed, and advise on cable type and containment that meets the brief.",
     resolution: "We install cabling using agreed routes and methods, with minimal impact on finishes. We use appropriate trunking and fixings and document the installation for future reference.",
     ctaText: "Need cabling in an older building? We retrofit data cabling with minimal disruption.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "upgrading-legacy-cat5-network-cabling", category: "data-cabling-guides", title: "Upgrading Legacy Cat5 Network Cabling" },
       { slug: "network-cabling-new-commercial-buildings", category: "data-cabling-guides", title: "Installing Network Cabling in New Commercial Buildings" },
@@ -214,7 +214,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We review camera positions, run lengths and existing cabling. We recommend cable type (e.g. Cat6/Cat6a), PoE budget and routing to avoid interference and stay within limits.",
     resolution: "We install cabling to best practice: correct category, labelled runs, tested and certified. We document the installation so that future changes or faults can be traced quickly.",
     ctaText: "Need CCTV cabling installed to best practice? We design and install for commercial CCTV systems.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "poe-cabling-cctv-systems", category: "data-cabling-guides", title: "PoE Cabling for CCTV Systems" },
       { slug: "structured-cabling-for-cctv", category: "data-cabling-guides", title: "Structured cabling for CCTV" },
@@ -230,7 +230,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We assess reader and controller positions, run lengths and power requirements. We specify cabling and PoE capacity and plan routes that avoid interference and meet the access control design.",
     resolution: "We install Cat6/Cat6a cabling to readers and controllers, terminate to patch panels or direct to controllers, and test. We document runs for maintenance and future additions.",
     ctaText: "Need cabling for access control? We install data cabling for commercial access control systems.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "poe-for-cctv-and-access", category: "data-cabling-guides", title: "PoE for CCTV and access" },
       { slug: "structured-cabling-installation-offices", category: "data-cabling-guides", title: "Structured Cabling Installation for Offices" },
@@ -246,7 +246,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We design to the relevant standards and specify cable, connectivity and testing. We advise on which standard applies (e.g. generic cabling vs. specific application) and what documentation you will receive.",
     resolution: "We install and test to the agreed standard and provide test results (e.g. length, attenuation, crosstalk). We document the installation so it can be maintained and extended in line with the standard.",
     ctaText: "Need standards-compliant cabling? We install and certify structured cabling for commercial buildings.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "cat6-vs-cat6a-network-cabling", category: "data-cabling-guides", title: "Cat6 vs Cat6a Network Cabling" },
       { slug: "network-cabling-new-commercial-buildings", category: "data-cabling-guides", title: "Installing Network Cabling in New Commercial Buildings" },
@@ -262,7 +262,7 @@ export const dataCablingGuidesPages: InfoPageData[] = [
     diagnosis: "We survey the room, cabinet positions and equipment. We propose a layout with cable management, labelling and (if needed) separation of power and data runs to improve airflow and maintainability.",
     resolution: "We install cable management, route and label cables, and document the layout. We leave capacity for growth and ensure the layout supports safe and efficient operation.",
     ctaText: "Need a server room cabling layout? We design and install organised cabling for server and comms rooms.",
-    relatedServices: ["commercial-cctv-installation", "access-control-systems", "ip-camera-systems", "security-system-integration"],
+    relatedServices: ["data-cabling", "commercial-cctv", "access-control-systems"],
     relatedPages: [
       { slug: "data-cabinet-installation-server-rooms", category: "data-cabling-guides", title: "Data Cabinet Installation for Small Server Rooms" },
       { slug: "patch-panel-installation-network-organisation", category: "data-cabling-guides", title: "Patch Panel Installation and Network Organisation" },

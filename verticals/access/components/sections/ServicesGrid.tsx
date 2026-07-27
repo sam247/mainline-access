@@ -13,18 +13,19 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Network,
 };
 
-const prioritySlugs = ["access-control-systems", "commercial-cctv-installation", "ip-camera-systems", "perimeter-security-systems"];
-const homepageFeaturedSlugs = ["security-system-integration"] as const;
+const prioritySlugs = ["access-control-systems", "commercial-cctv", "door-entry-intercoms", "perimeter-security"];
+const homepageFeaturedSlugs = ["data-cabling"] as const;
 
 const homepageServiceImages: Record<(typeof homepageFeaturedSlugs)[number], string> = {
-  "security-system-integration": "/images/projects/project-access-1.jpg",
+  "data-cabling": "/images/projects/project-access-1.jpg",
 };
 
 const serviceBenefits: Record<string, string[]> = {
   "access-control-systems": ["Card, fob and biometric entry", "Multi-site centralised management", "Full audit trail and reporting"],
-  "commercial-cctv-installation": ["HD and 4K camera systems", "Remote monitoring and playback", "Night vision and analytics"],
-  "ip-camera-systems": ["PoE network cameras", "Scalable multi-site coverage", "Cloud and on-premise storage"],
-  "perimeter-security-systems": ["Fence detection and thermal imaging", "Integrated CCTV and access alerts", "BS EN compliant installations"],
+  "commercial-cctv": ["HD and 4K camera systems", "Remote monitoring and playback", "Night vision and analytics"],
+  "door-entry-intercoms": ["Video and audio intercoms", "Reception visitor panels", "Multi-tenant calling systems"],
+  "perimeter-security": ["Gates, barriers and detection", "Vehicle and boundary control", "Integrated CCTV at the edge"],
+  "data-cabling": ["Structured Cat6 and fibre", "PoE for cameras and readers", "Testing and certification"],
 };
 
 const ServicesGrid = () => {
@@ -44,8 +45,8 @@ const ServicesGrid = () => {
             Our Core Security Services
           </h2>
           <p className="text-muted-foreground">
-            We deliver access, CCTV and integrated security packages for business-critical sites with compliance and operational uptime requirements.
-            Projects include new fit-outs, phased upgrades and multi-system integration for healthcare, education, logistics and commercial estates.
+            We deliver five commercial pillars—access control, CCTV systems, door entry, perimeter security and data cabling—for business-critical sites with compliance and uptime requirements.
+            Projects include new fit-outs, phased upgrades and joined-up programmes for healthcare, education, logistics and commercial estates.
           </p>
         </div>
 
@@ -93,9 +94,9 @@ const ServicesGrid = () => {
         {homepageFeaturedServices.length > 0 && (
           <div className="mt-12">
             <div className="mb-6 text-center">
-              <h3 className="font-display text-2xl font-bold text-foreground">Integrated Security Solutions</h3>
+              <h3 className="font-display text-2xl font-bold text-foreground">Network infrastructure for security</h3>
               <p className="mt-2 text-muted-foreground">
-                For multi-system environments and complex compliance requirements, our integration service brings access, CCTV and perimeter security together.
+                Data Cabling owns the physical plant—structured cabling, PoE, cabinets and certification—that CCTV, access and door entry systems rely on.
               </p>
             </div>
             <div className="grid gap-6 md:grid-cols-2">

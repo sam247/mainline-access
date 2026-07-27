@@ -19,7 +19,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Out-of-hours and weekend access",
       "Multi-tenant or landlord-controlled areas",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a door access control survey and quote. We specify readers, controllers and integration.",
   },
   {
@@ -40,7 +40,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Pedestrian gates and turnstiles",
       "Reception or intercom release",
     ],
-    relatedServiceSlugs: ["access-control-systems", "perimeter-security-systems", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["perimeter-security", "access-control-systems", "commercial-cctv"],
     ctaText: "Request a gate access control survey and quote. We cover barriers, gates and integration.",
   },
   {
@@ -61,7 +61,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Transport and logistics hubs",
       "Restricted or high-security zones",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["perimeter-security", "access-control-systems", "commercial-cctv"],
     ctaText: "Request a turnstile access survey and quote. We specify for flow, security and integration.",
   },
   {
@@ -82,7 +82,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Restricted research or clean areas",
       "Multi-factor entry at critical doors",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a biometric access control survey and quote. We specify for security level and integration.",
   },
   {
@@ -103,7 +103,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Time-based access and area restrictions",
       "Integration with HR or visitor systems",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a card access system survey and quote. We design for scale and integration.",
   },
   {
@@ -124,7 +124,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Franchise or tenant-managed sites",
       "Scalable rollout without local servers",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "ip-camera-systems"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a cloud access control survey and quote. We specify for remote and multi-site management.",
   },
   {
@@ -145,7 +145,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Reception-controlled internal doors",
       "Integration with meeting room or desk booking",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["door-entry-intercoms", "access-control-systems", "commercial-cctv"],
     ctaText: "Request a reception access control survey and quote. We design for visitors and staff flow.",
   },
   {
@@ -166,7 +166,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Franchise or tenant sites",
       "Rollout of new sites with same standard",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["access-control-systems", "commercial-cctv"],
     ctaText: "Request a multi-site access control survey and quote. We design for centralised management and scale.",
   },
   {
@@ -187,7 +187,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "Server rooms or storage",
       "Temporary or contractor access",
     ],
-    relatedServiceSlugs: ["access-control-systems", "security-system-integration", "perimeter-security-systems"],
+    relatedServiceSlugs: ["access-control-systems", "perimeter-security"],
     ctaText: "Request a keypad access survey and quote. We specify for doors and gates with audit where needed.",
   },
   {
@@ -208,7 +208,7 @@ export const accessControlTopics: ProgrammaticTopic[] = [
       "ANPR and permit or allow lists",
       "Visitor and delivery vehicle management",
     ],
-    relatedServiceSlugs: ["access-control-systems", "gate-access-control", "commercial-cctv-installation"],
+    relatedServiceSlugs: ["perimeter-security", "access-control-systems", "commercial-cctv"],
     ctaText: "Request a vehicle access control survey and quote. We cover barriers, ANPR and integration.",
   },
 ];
