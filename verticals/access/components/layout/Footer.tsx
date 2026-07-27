@@ -27,7 +27,7 @@ const Footer = () => {
               />
             </div>
             <p className="mb-6 text-sm text-neutral-300">
-              Access control, CCTV and integrated security systems for commercial and public-sector sites across the UK.
+              Access control, CCTV and integrated security systems for commercial and public-sector sites across London, the M25 and the Home Counties.
             </p>
             <div className="flex gap-4">
               <a href={companyInfo.social.linkedin} className="text-neutral-400 transition-colors hover:text-white" aria-label="LinkedIn">

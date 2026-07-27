@@ -37,6 +37,27 @@ export async function generateStaticParams() {
 }
 
 type Props = { params: { serviceSlug: string; locationSlug: string } };
+
+const NEAR_ME_FALLBACK = "/access-control-systems-near-me";
+
+/** Permanent redirect for retired / unknown location slugs (no mass next.config list). */
+function redirectUnknownLocation(serviceSlug: string): never {
+  const isValidServiceSlug = services.some((s) => s.slug === serviceSlug);
+  if (isValidServiceSlug) {
+    permanentRedirect(`/services/${serviceSlug}`);
+  }
+  if (isTopicLocationSlug(serviceSlug)) {
+    const topic = getTopicForRouteSlug(serviceSlug);
+    if (topic) {
+      const hubPath = TOPIC_HUB_PATH[topic.slug];
+      if (hubPath) permanentRedirect(hubPath);
+      const primaryService = topic.relatedServiceSlugs?.[0];
+      if (primaryService) permanentRedirect(`/services/${primaryService}`);
+    }
+  }
+  permanentRedirect(NEAR_ME_FALLBACK);
+}
+
 function trimSidebarBullet(input: string, maxWords = 8) {
   const cleaned = input.trim().replace(/\s+/g, " ");
   const words = cleaned.split(/\s+/);
@@ -95,7 +116,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? locationSlug.replace(/(-\d+)+$/, "")
     : locationSlug;
   const location = locations.find((l) => l.id === canonicalLocationSlug);
-  if (!location) return { title: "Not Found" };
+  if (!location) {
+    redirectUnknownLocation(serviceSlug);
+  }
 
   if (isTopicLocationSlug(serviceSlug)) {
     if (isGlobalTopicSlugForLocation(serviceSlug)) {
@@ -154,7 +177,9 @@ export default async function LocationRoute({ params }: Props) {
     }
   }
   const location = locations.find((l) => l.id === canonicalLocationSlug);
-  if (!location) notFound();
+  if (!location) {
+    redirectUnknownLocation(serviceSlug);
+  }
 
   if (isTopicLocationSlug(serviceSlug)) {
     if (isGlobalTopicSlugForLocation(serviceSlug)) {

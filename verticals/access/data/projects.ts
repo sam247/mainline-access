@@ -215,6 +215,25 @@ const projectDefinitions: ProjectScenarioDefinition[] = [
   },
 ];
 
-export const projects = mergeProjectScenarioContent(generatedProjects, projectDefinitions);
+export const projects = mergeProjectScenarioContent(generatedProjects, projectDefinitions).map((project) => {
+  // Keep scenario copy locations aligned with territory (do not rely on generateProjects cycling order).
+  const locationByProjectId: Record<string, string> = {
+    "project-access-1": "london",
+    "project-access-2": "richmond",
+    "project-access-3": "chiswick",
+    "project-access-4": "wimbledon",
+    "project-access-5": "kingston",
+    "project-access-6": "fulham",
+  };
+  const locationId = locationByProjectId[project.id];
+  if (!locationId) return project;
+  const location = locations.find((entry) => entry.id === locationId);
+  if (!location) return project;
+  return {
+    ...project,
+    locationId: location.id,
+    location: location.name,
+  };
+});
 export const publishedProjects = projects;
 export const homepageProjects = publishedProjects.slice(0, 6);

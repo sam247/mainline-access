@@ -8,7 +8,7 @@ const homepageTrustPoints: HomepageTrustPointsSix = [
   { icon: "BadgeCheck", title: "Proven integration", description: "Works with major brands, BMS and legacy building systems." },
   { icon: "Clock", title: "Programme-led delivery", description: "Installations planned around access, compliance and your milestones." },
   { icon: "Wrench", title: "Ongoing support", description: "Maintenance, documentation and updates when your needs change." },
-  { icon: "Headphones", title: "Sector experience", description: "Hospitals, data centres, warehouses and offices across the UK." },
+  { icon: "Headphones", title: "Sector experience", description: "Hospitals, data centres, warehouses and offices across London, the M25 and the Home Counties." },
 ];
 
 /** Partner site for cross-vertical linking (Surveys — operating group). */
@@ -49,7 +49,7 @@ export const verticalConfig: VerticalConfig = {
   relatedServicesIntro:
     "Security and access solutions can include access control, CCTV, perimeter detection and integration with existing systems. In addition to the service above, we offer the following so you can find the right combination for your site.",
   relatedLocationsIntro:
-    "We install and maintain security systems across the UK. Select an area below for local information and contact options.",
+    "We install and maintain security systems across London, the M25 belt, Hertfordshire, Bedfordshire, Buckinghamshire and Oxfordshire. Select an area below for local information and contact options.",
   crossVerticalLinks: [
     { label: "Topographical surveys", url: `${partnerBaseUrl}${partnerTopographicalSurveyPath}` },
   ],

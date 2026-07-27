@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   if (!service) return { title: "Not Found" };
   return {
     title: `${service.title} Near Me | ${verticalConfig.siteName}`,
-    description: `Find ${service.title.toLowerCase()} near you. ${verticalConfig.siteName} installs access control, CCTV and integrated security across the UK. Free site surveys.`,
+    description: `Find ${service.title.toLowerCase()} near you. ${verticalConfig.siteName} installs access control, CCTV and integrated security across London, the M25 and the Home Counties. Free site surveys.`,
     alternates: { canonical: `${verticalConfig.baseUrl}${pagePath}` },
   };
 }

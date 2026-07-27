@@ -1,14 +1,42 @@
 /**
  * Lookup of neighbouring location ids per location. Keys and values are location ids (slug form).
  * Used for "Nearby areas we cover" and "Nearby service areas" link mesh on location pages.
+ * All IDs must exist in Access `locations.ts`.
  */
 import { getCountyPeerLocationIds } from "./uk-location-hierarchy";
 
 export const locationNeighbours: Record<string, string[]> = {
-  essex: ["chelmsford", "colchester", "basildon", "brentwood", "braintree", "southend"],
-  london: ["camden", "islington", "westminster", "kensington", "fulham"],
+  london: ["camden", "islington", "kensington", "chelsea", "southwark", "hackney"],
   watford: ["st-albans", "hemel-hempstead", "bushey", "rickmansworth", "radlett"],
-  manchester: ["salford", "trafford", "stockport", "oldham", "rochdale"],
+  "st-albans": ["watford", "hatfield", "harpenden", "hemel-hempstead", "radlett"],
+  "hemel-hempstead": ["watford", "berkhamsted", "kings-langley", "st-albans"],
+  luton: ["dunstable", "houghton-regis", "harpenden", "st-albans"],
+  bedford: ["ampthill", "flitwick", "sandy", "biggleswade"],
+  "milton-keynes": ["newport-pagnell", "leighton-buzzard", "bedford", "buckingham"],
+  "high-wycombe": ["beaconsfield", "marlow", "amersham", "maidenhead"],
+  oxford: ["kidlington", "abingdon", "bicester", "didcot"],
+  dartford: ["greenhithe", "swanley", "gravesend", "bexley", "erith"],
+  swanley: ["dartford", "orpington", "bexleyheath", "sevenoaks"],
+  sevenoaks: ["tonbridge", "swanley", "orpington", "bromley"],
+  tonbridge: ["sevenoaks", "orpington", "bromley", "swanley"],
+  greenhithe: ["dartford", "gravesend", "erith", "bexley"],
+  gravesend: ["dartford", "greenhithe", "grays", "thurrock"],
+  reigate: ["redhill", "banstead", "epsom", "caterham"],
+  redhill: ["reigate", "caterham", "crawley", "banstead"],
+  crawley: ["redhill", "reigate", "leatherhead", "epsom"],
+  guildford: ["woking", "leatherhead", "cobham", "weybridge"],
+  woking: ["guildford", "weybridge", "cobham", "staines"],
+  staines: ["egham", "chertsey", "weybridge", "hounslow"],
+  slough: ["windsor", "maidenhead", "uxbridge", "hounslow"],
+  windsor: ["slough", "maidenhead", "egham", "staines"],
+  maidenhead: ["windsor", "slough", "marlow", "high-wycombe"],
+  epping: ["loughton", "waltham-abbey", "harlow", "brentwood"],
+  loughton: ["epping", "waltham-abbey", "waltham-forest", "ilford"],
+  harlow: ["epping", "bishops-stortford", "hoddesdon", "cheshunt"],
+  thurrock: ["grays", "basildon", "dartford", "romford"],
+  grays: ["thurrock", "basildon", "dartford", "romford"],
+  basildon: ["grays", "thurrock", "brentwood", "romford"],
+  brentwood: ["basildon", "epping", "romford", "ilford"],
   chislehurst: ["sidcup", "bromley", "petts-wood", "bickley", "new-eltham", "mottingham"],
   sidcup: ["new-eltham", "mottingham", "chislehurst", "bexley", "dartford", "bromley"],
   bickley: ["petts-wood", "bromley", "chislehurst", "beckenham", "west-wickham", "orpington"],
@@ -17,40 +45,33 @@ export const locationNeighbours: Record<string, string[]> = {
   "petts-wood": ["bickley", "chislehurst", "bromley", "orpington", "beckenham", "west-wickham"],
   blackheath: ["greenwich", "mottingham", "new-eltham", "beckenham", "bromley", "lewisham"],
   "west-wickham": ["beckenham", "bromley", "petts-wood", "bickley", "orpington", "sidcup"],
-  swanley: ["dartford", "orpington", "bexley", "bexleyheath", "sevenoaks"],
   bexleyheath: ["bexley", "sidcup", "erith", "dartford", "bromley"],
   erith: ["bexleyheath", "dartford", "gravesend", "bexley"],
-  wilmington: ["dartford", "longfield", "chislehurst", "mottingham"],
-  greenhithe: ["dartford", "gravesend", "bexley", "erith"],
-  longfield: ["west-malling", "dartford", "wilmington"],
-  "west-malling": ["maidstone", "kings-hill", "sevenoaks", "tonbridge"],
-  "kings-hill": ["west-malling", "maidstone", "tonbridge"],
-  faversham: ["whitstable", "canterbury", "ashford"],
-  whitstable: ["canterbury", "faversham"],
-  "haywards-heath": ["burgess-hill", "crawley", "brighton"],
-  "burgess-hill": ["haywards-heath", "worthing", "crawley"],
-  "east-grinstead": ["crawley", "reigate", "horsham"],
-  uckfield: ["crowborough", "lewes", "brighton"],
-  crowborough: ["tunbridge-wells", "uckfield", "brighton"],
-  lewes: ["brighton", "eastbourne", "uckfield"],
-  borehamwood: ["st-albans", "watford", "hitchin", "hemel-hempstead"],
-  berkhamsted: ["hemel-hempstead", "tring", "chesham"],
+  borehamwood: ["st-albans", "watford", "elstree", "radlett", "barnet"],
+  berkhamsted: ["hemel-hempstead", "tring", "chesham", "kings-langley"],
   tring: ["berkhamsted", "aylesbury", "dunstable", "hemel-hempstead"],
-  dunstable: ["luton", "leighton-buzzard", "tring"],
-  biggleswade: ["sandy", "bedford", "st-neots"],
+  dunstable: ["luton", "leighton-buzzard", "houghton-regis", "tring"],
+  biggleswade: ["sandy", "bedford", "hitchin"],
   "leighton-buzzard": ["milton-keynes", "dunstable", "aylesbury"],
   ampthill: ["bedford", "flitwick", "luton"],
   flitwick: ["ampthill", "bedford", "dunstable"],
   sandy: ["biggleswade", "bedford"],
   beaconsfield: ["high-wycombe", "gerrards-cross", "amersham"],
-  "gerrards-cross": ["beaconsfield", "amersham"],
-  marlow: ["high-wycombe", "maidenhead", "cookham"],
+  "gerrards-cross": ["beaconsfield", "amersham", "denham", "uxbridge"],
+  marlow: ["high-wycombe", "maidenhead", "bourne-end"],
   "princes-risborough": ["aylesbury", "high-wycombe"],
   "bourne-end": ["marlow", "high-wycombe", "maidenhead"],
-  cookham: ["maidenhead", "marlow", "high-wycombe"],
   chesham: ["amersham", "berkhamsted", "high-wycombe"],
   amersham: ["chesham", "beaconsfield", "high-wycombe"],
   wendover: ["aylesbury", "high-wycombe"],
+  denham: ["uxbridge", "gerrards-cross", "rickmansworth", "beaconsfield"],
+  "potters-bar": ["barnet", "enfield", "hatfield", "borehamwood"],
+  rickmansworth: ["watford", "denham", "harrow", "bushey"],
+  barnet: ["enfield", "potters-bar", "borehamwood", "haringey"],
+  enfield: ["barnet", "cheshunt", "waltham-abbey", "haringey"],
+  romford: ["havering", "ilford", "grays", "basildon"],
+  hounslow: ["isleworth", "brentford", "uxbridge", "staines"],
+  uxbridge: ["hillingdon", "denham", "slough", "hounslow"],
 };
 
 const NEIGHBOUR_LOCATIONS_MAX = 8;
@@ -80,20 +101,12 @@ function mergeUniqueIds(preferred: string[], fallback: string[], max: number, ex
  */
 export function getNeighbourLocationIds(
   currentLocationId: string,
-  allLocationIds: string[]
+  allLocationIds: string[],
+  max: number = NEIGHBOUR_LOCATIONS_MAX
 ): string[] {
-  const others = allLocationIds.filter((id) => id !== currentLocationId);
-  const countyPeers = getCountyPeerLocationIds(currentLocationId, NEIGHBOUR_LOCATIONS_MAX, allLocationIds);
   const neighbours = locationNeighbours[currentLocationId];
-
-  if (neighbours && neighbours.length > 0) {
-    const fromMap = neighbours.filter((id) => allLocationIds.includes(id));
-    return mergeUniqueIds([...fromMap, ...countyPeers], others, NEIGHBOUR_LOCATIONS_MAX, currentLocationId);
-  }
-
-  if (countyPeers.length >= 3) {
-    return mergeUniqueIds(countyPeers, others, NEIGHBOUR_LOCATIONS_MAX, currentLocationId);
-  }
-
-  return others.slice(0, NEIGHBOUR_LOCATIONS_MAX);
+  const countyPeers = getCountyPeerLocationIds(currentLocationId, max, allLocationIds);
+  const preferred = neighbours ? [...neighbours, ...countyPeers] : countyPeers;
+  const fallback = allLocationIds.filter((id) => id !== currentLocationId);
+  return mergeUniqueIds(preferred, fallback, max, currentLocationId);
 }

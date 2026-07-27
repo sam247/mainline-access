@@ -23,7 +23,7 @@ const servicePriorityFallback = [
   "security-system-integration",
 ];
 
-const preferredLocations = ["london", "manchester", "birmingham"];
+const preferredLocations = ["london", "watford", "slough", "milton-keynes"];
 const serviceFallback = {
   title: "CCTV Installation Services",
   heroSubtitle: "Deploy secure, reliable CCTV for commercial sites with a clear scope, installation plan and handover support.",

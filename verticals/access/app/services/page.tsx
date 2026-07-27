@@ -16,7 +16,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export const metadata: Metadata = {
   title: "Our Services | Mainline Access",
-  description: "Commercial security services including access control, CCTV, IP camera systems, perimeter security and system integration across the UK.",
+  description: "Commercial security services including access control, CCTV, IP camera systems, perimeter security and system integration across London, the M25 and the Home Counties.",
   alternates: { canonical: "https://mainlineaccess.co.uk/services" },
 };
 

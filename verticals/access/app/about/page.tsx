@@ -34,7 +34,7 @@ export default function AboutPage() {
             <p className="text-lg text-primary-foreground/80">
               Commercial access control, CCTV, perimeter protection and system integration for offices, logistics, healthcare and critical sites. We design and deliver proportionate security that fits your operations and compliance needs.
             </p>
-            <p className="mt-3 text-sm text-primary-foreground/70">Commercial security and access systems across the UK.</p>
+            <p className="mt-3 text-sm text-primary-foreground/70">Commercial security and access systems across London, the M25 and the Home Counties.</p>
           </div>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function AboutPage() {
                 Mainline Access supplies and supports electronic security for commercial and public-sector clients — from door access and intercom to IP cameras, perimeter detection and unified monitoring platforms.
               </p>
               <p className="text-muted-foreground">
-                Mainline Access delivers specialist security and access systems for commercial and public-sector sites across the UK.
+                Mainline Access delivers specialist security and access systems for commercial and public-sector sites across London, the M25 belt and the Home Counties.
               </p>
             </div>
             <div className="aspect-[4/3] overflow-hidden rounded-lg bg-muted">

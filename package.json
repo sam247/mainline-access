@@ -7,7 +7,8 @@
   ],
   "scripts": {
     "dev": "npm run dev --workspace=verticals-access",
-    "build": "npm run build --workspace=verticals-access",
+    "build": "npm run validate:territory && npm run build --workspace=verticals-access",
+    "validate:territory": "node scripts/validate-access-territory.mjs",
     "start": "npm run start --workspace=verticals-access",
     "lint": "npm run lint --workspace=verticals-access",
     "blog:image-manifest": "node scripts/blog-image-manifest.mjs --vertical=access",

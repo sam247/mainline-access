@@ -11,7 +11,7 @@ import { cn } from "../utils/cn";
 
 const FOOTER_INLINE_MAX = 8;
 
-type FooterRegionKey = "south" | "midlands" | "north" | "scotland";
+type FooterRegionKey = "london" | "home-counties" | "m25-belt";
 
 type FooterRegionDefinition = {
   key: FooterRegionKey;
@@ -22,9 +22,9 @@ type FooterRegionDefinition = {
 
 const FOOTER_REGION_DEFINITIONS: readonly FooterRegionDefinition[] = [
   {
-    key: "south",
-    label: "South",
-    regionNames: ["London", "South East", "East of England", "South West"],
+    key: "london",
+    label: "London",
+    regionNames: ["London"],
     preferredIds: [
       "richmond",
       "kingston",
@@ -33,35 +33,38 @@ const FOOTER_REGION_DEFINITIONS: readonly FooterRegionDefinition[] = [
       "wandsworth",
       "ealing",
       "hammersmith",
-      "reading",
+      "hounslow",
     ],
   },
   {
-    key: "midlands",
-    label: "Midlands",
-    regionNames: ["Midlands"],
+    key: "home-counties",
+    label: "Home Counties",
+    regionNames: ["Home Counties"],
     preferredIds: [
-      "birmingham",
-      "coventry",
-      "leicester",
-      "nottingham",
-      "derby",
-      "northampton",
+      "watford",
+      "st-albans",
+      "luton",
+      "bedford",
       "milton-keynes",
       "high-wycombe",
+      "oxford",
+      "aylesbury",
     ],
   },
   {
-    key: "north",
-    label: "North",
-    regionNames: ["North West", "Yorkshire and the Humber", "North East"],
-    preferredIds: ["manchester", "leeds", "liverpool", "sheffield", "newcastle", "preston"],
-  },
-  {
-    key: "scotland",
-    label: "Scotland",
-    regionNames: ["Scotland"],
-    preferredIds: ["glasgow", "edinburgh", "aberdeen"],
+    key: "m25-belt",
+    label: "M25 Belt",
+    regionNames: ["M25 Belt"],
+    preferredIds: [
+      "dartford",
+      "guildford",
+      "slough",
+      "crawley",
+      "grays",
+      "thurrock",
+      "sevenoaks",
+      "reigate",
+    ],
   },
 ] as const;
 
@@ -81,7 +84,7 @@ export function FooterServiceAreaGroups({
   viewAllAreasHref,
 }: FooterServiceAreaGroupsProps) {
   const tabsId = useId();
-  const [activeRegion, setActiveRegion] = useState<FooterRegionKey>("south");
+  const [activeRegion, setActiveRegion] = useState<FooterRegionKey>("london");
   const regionGroups = useMemo(() => {
     const idToName = Object.fromEntries(locations.map((l) => [l.id, l.name]));
 

@@ -21,7 +21,7 @@ type RelatedLink = {
   href: string;
 };
 
-const PREFERRED_LOCATION_IDS = ["london", "manchester", "birmingham"] as const;
+const PREFERRED_LOCATION_IDS = ["london", "watford", "slough", "milton-keynes"] as const;
 const PREFERRED_SERVICE_SLUGS = ["access-control-systems", "commercial-cctv-installation", "perimeter-security-systems", "security-system-integration"] as const;
 
 function getOrderedLocations() {
