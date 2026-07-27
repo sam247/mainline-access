@@ -1,0 +1,38 @@
+{
+  "name": "mainline-access",
+  "private": true,
+  "workspaces": [
+    "engine",
+    "verticals/access"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=verticals-access",
+    "build": "npm run build --workspace=verticals-access",
+    "start": "npm run start --workspace=verticals-access",
+    "lint": "npm run lint --workspace=verticals-access",
+    "blog:image-manifest": "node scripts/blog-image-manifest.mjs --vertical=access",
+    "blog:place-images": "node scripts/blog-image-manifest.mjs --vertical=access | node scripts/blog-place-images.mjs --source=./assets --vertical=access",
+    "project:image-manifest": "node scripts/project-image-manifest.mjs --vertical=access",
+    "project:place-images": "node scripts/project-place-images.mjs --source=./assets --manifest=project-manifest.json --vertical=access",
+    "images:sync-assets": "node scripts/sync-assets-from-public.mjs --vertical=access",
+    "images:place-all": "npm run blog:place-images && node scripts/project-image-manifest.mjs --vertical=access > project-manifest.json && npm run project:place-images",
+    "images:roundtrip-from-public": "npm run images:sync-assets && npm run images:place-all",
+    "verify:public-images": "node scripts/verify-public-images.mjs --vertical=access",
+    "verify:unique-project-images": "node scripts/verify-unique-project-images.mjs --vertical=access",
+    "images:compress": "node scripts/compress-public-images.mjs --vertical=access",
+    "seo:striking-distance": "node scripts/gsc-striking-distance.mjs --vertical=access",
+    "generate:uk-coverage-map": "node scripts/generate-uk-coverage-map.mjs"
+  },
+  "devDependencies": {
+    "d3-geo": "^3.1.1",
+    "sharp": "^0.34.5",
+    "topojson-client": "^3.1.0"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+  "resolutions": {
+    "next": "14.2.35"
+  },
+  "overrides": {
+    "next": "14.2.35"
+  }
+}

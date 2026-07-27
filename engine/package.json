@@ -1,0 +1,55 @@
+{
+  "name": "engine",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./components": "./components/index.ts",
+    "./components/ui/button": "./components/ui/button.tsx",
+    "./components/NearMeLocationList": "./components/NearMeLocationList.tsx",
+    "./components/navigation/ResourcesMenu": "./components/navigation/ResourcesMenu.tsx",
+    "./components/navigation/resources-menu-utils": "./components/navigation/resources-menu-utils.ts",
+    "./components/navigation": "./components/navigation/index.ts",
+    "./data/locations": "./data/locations.ts",
+    "./data/uk-location-hierarchy": "./data/uk-location-hierarchy.ts",
+    "./data/key-location-ids": "./data/key-location-ids.ts",
+    "./data/mainline-group": "./data/mainline-group.ts",
+    "./data/aligned-contractor-territory-locations": "./data/aligned-contractor-territory-locations.ts",
+    "./schema": "./schema/index.ts",
+    "./tools": "./tools/index.ts",
+    "./utils": "./utils/index.ts",
+    "./types": "./types/index.ts",
+    "./validation": "./validation/index.ts",
+    "./lib/phone/handleCallClick": "./lib/phone/handleCallClick.ts",
+    "./lib/pageWeighting": "./lib/pageWeighting.ts"
+  },
+  "peerDependencies": {
+    "next": ">=14",
+    "react": "^18",
+    "react-dom": "^18",
+    "zod": ">=4"
+  },
+  "dependencies": {
+    "@radix-ui/react-collapsible": "^1.1.12",
+    "@radix-ui/react-navigation-menu": "^1.2.14",
+    "@radix-ui/react-slot": "^1.2.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "libphonenumber-js": "^1.11.15",
+    "lucide-react": "^0.577.0",
+    "mapbox-gl": "^3.26.0",
+    "react-map-gl": "^8.1.1",
+    "tailwind-merge": "^3.5.0",
+    "validator": "^13.12.0",
+    "zod": ">=4"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/validator": "^13.12.0",
+    "typescript": "^5"
+  }
+}
