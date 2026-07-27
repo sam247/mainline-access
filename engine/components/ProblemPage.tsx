@@ -170,7 +170,7 @@ export function ProblemPage({
         data={{ breadcrumbs }}
       />
       <section className="section-padding" data-layout-variant={["A", "B", "C"][openingVariant]}>
-        <div className="container max-w-4xl">
+        <div className="container">
           <BreadcrumbNav items={breadcrumbs} />
           <h1 className="mb-6 font-display text-3xl font-bold md:text-4xl">{problem.title}</h1>
 

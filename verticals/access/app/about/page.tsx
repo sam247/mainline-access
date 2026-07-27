@@ -59,7 +59,7 @@ export default function AboutPage() {
       </section>
 
       <section className="section-padding bg-secondary">
-        <div className="container max-w-4xl">
+        <div className="container">
           <h2 className="mb-4 font-display text-3xl font-bold">What we do</h2>
           <p className="mb-6 text-muted-foreground">
             Our services cover access, video, perimeter and integration. Examples include:
@@ -80,7 +80,7 @@ export default function AboutPage() {
       </section>
 
       <section className="section-padding">
-        <div className="container max-w-4xl">
+        <div className="container">
           <h2 className="mb-4 font-display text-3xl font-bold">How we work</h2>
           <ol className="list-decimal space-y-3 pl-5 text-muted-foreground">
             <li>
@@ -97,7 +97,7 @@ export default function AboutPage() {
       </section>
 
       <section className="section-padding bg-secondary">
-        <div className="container max-w-4xl">
+        <div className="container">
           <h2 className="mb-4 font-display text-3xl font-bold">Where we operate</h2>
           <p className="text-muted-foreground">
             We work UK-wide, with strong coverage in London and the South East. Contact us to discuss national roll-outs or single-site projects.

@@ -1,10 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MapPin, Clock, Linkedin, Twitter, Facebook } from "lucide-react";
+import { Mail, MapPin, Phone, Clock } from "lucide-react";
 import { companyInfo, services, locations } from "@/lib/data";
 import { verticalConfig } from "@/config";
-import { FooterServiceAreaGroups, GroupFooter, getServiceUrl } from "engine";
+import TrackableEmailLink from "@/components/ui/TrackableEmailLink";
+import { FooterServiceAreaGroups, GroupFooter, TrackablePhoneLink, getServiceUrl } from "engine";
 import { footerGroupLinks, footerGroupSectionLabel } from "@/lib/groupPresence";
+import { industries } from "@/data/industries";
 
 const FOOTER_LOGO_WIDTH = 210;
 
@@ -14,9 +16,9 @@ const Footer = () => {
   return (
     <footer className="bg-charcoal pb-14 text-neutral-50">
       <div className="container py-12 md:py-16">
-        <div className="grid grid-cols-1 gap-10 md:gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 md:gap-8 md:grid-cols-2 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)]">
           {/* Company Info */}
-          <div>
+          <div className="pr-0 lg:pr-4">
             <div className="mb-4 flex items-center gap-2">
               <Image
                 src="/logo_white.svg"
@@ -29,17 +31,39 @@ const Footer = () => {
             <p className="mb-6 text-sm text-neutral-300">
               Access control, CCTV and integrated security systems for commercial and public-sector sites across London, the M25 and the Home Counties.
             </p>
-            <div className="flex gap-4">
-              <a href={companyInfo.social.linkedin} className="text-neutral-400 transition-colors hover:text-white" aria-label="LinkedIn">
-                <Linkedin className="h-5 w-5" />
-              </a>
-              <a href={companyInfo.social.twitter} className="text-neutral-400 transition-colors hover:text-white" aria-label="Twitter">
-                <Twitter className="h-5 w-5" />
-              </a>
-              <a href={companyInfo.social.facebook} className="text-neutral-400 transition-colors hover:text-white" aria-label="Facebook">
-                <Facebook className="h-5 w-5" />
-              </a>
-            </div>
+            <ul className="space-y-3">
+              <li className="flex items-start gap-3">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
+                <span className="text-sm text-neutral-300">{companyInfo.address}</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
+                <TrackableEmailLink
+                  email={companyInfo.email}
+                  sourceVertical={verticalConfig.verticalId}
+                  sourcePagePath="/"
+                  className="text-sm text-neutral-300 transition-colors hover:text-white"
+                >
+                  {companyInfo.email}
+                </TrackableEmailLink>
+              </li>
+              <li className="flex items-start gap-3">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
+                <TrackablePhoneLink
+                  phone={companyInfo.phone}
+                  vertical={verticalConfig.verticalId}
+                  pagePath="/"
+                  source="footer"
+                  className="text-sm text-neutral-300 transition-colors hover:text-white"
+                >
+                  {companyInfo.phone || "Call us"}
+                </TrackablePhoneLink>
+              </li>
+              <li className="flex items-start gap-3">
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
+                <span className="text-sm text-neutral-300">{companyInfo.hours}</span>
+              </li>
+            </ul>
           </div>
 
           {/* Services */}
@@ -66,6 +90,11 @@ const Footer = () => {
             <h3 className="mb-4 font-display text-lg font-semibold">Guides & Resources</h3>
             <ul className="space-y-2">
               <li>
+                <Link href="/guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
+                  Security Guides
+                </Link>
+              </li>
+              <li>
                 <Link href="/cctv-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
                   CCTV Guides
                 </Link>
@@ -81,13 +110,13 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/data-cabling-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
-                  Data Cabling Guides
+                <Link href="/perimeter-security-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
+                  Perimeter Security Guides
                 </Link>
               </li>
               <li>
-                <Link href="/perimeter-security-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
-                  Perimeter Security
+                <Link href="/data-cabling-guides" className="text-sm text-neutral-300 transition-colors hover:text-white">
+                  Data Cabling Guides
                 </Link>
               </li>
               <li>
@@ -96,30 +125,31 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/industries" className="text-sm text-neutral-300 transition-colors hover:text-white">
-                  Industries
+                <Link href="/companies-cost" className="text-sm text-neutral-300 transition-colors hover:text-white">
+                  Cost Guidance
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Contact */}
+          {/* Industries */}
           <div>
-            <h3 className="mb-4 font-display text-lg font-semibold">Contact Us</h3>
-            <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
-                <a href={`mailto:${companyInfo.email}`} className="text-sm text-neutral-300 transition-colors hover:text-white">
-                  {companyInfo.email}
-                </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
-                <span className="text-sm text-neutral-300">{companyInfo.address}</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
-                <span className="text-sm text-neutral-300">{companyInfo.hours}</span>
+            <h3 className="mb-4 font-display text-lg font-semibold">Industries</h3>
+            <ul className="space-y-2">
+              {industries.map((industry) => (
+                <li key={industry.slug}>
+                  <Link
+                    href={`/industries/${industry.slug}`}
+                    className="text-sm text-neutral-300 transition-colors hover:text-white"
+                  >
+                    {industry.title}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/industries" className="text-sm font-medium text-neutral-300 transition-colors hover:text-white">
+                  View All →
+                </Link>
               </li>
             </ul>
           </div>
@@ -155,10 +185,6 @@ const Footer = () => {
             © {currentYear} {companyInfo.name}. All rights reserved.
           </p>
           <nav className="flex flex-wrap items-center justify-center gap-x-1 gap-y-1 sm:justify-end" aria-label="Footer">
-            <Link href="/about" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">About</Link>
-            <Link href="/service-areas" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">Service Areas</Link>
-            <Link href="/projects" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">Projects</Link>
-            <Link href="/blog" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">Blog</Link>
             <Link href="/privacy" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">Privacy</Link>
             <Link href="/terms" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">Terms</Link>
             <Link href="/contractors" className="inline-flex min-h-[44px] items-center px-2 text-sm text-neutral-400 transition-colors hover:text-white">Contractors</Link>
