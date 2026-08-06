@@ -27,6 +27,8 @@ import CTABanner from "@/components/sections/CTABanner";
 
 export const dynamic = "force-static";
 export const revalidate = false;
+/** Unknown combos 404 instead of on-demand serverless renders (FOT/ISR cost). */
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const serviceLocationParams = services.flatMap((s) =>

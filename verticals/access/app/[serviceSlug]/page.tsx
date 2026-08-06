@@ -12,6 +12,8 @@ import {
 
 export const dynamic = "force-static";
 export const revalidate = false;
+/** Unknown combos 404 instead of on-demand serverless renders (FOT/ISR cost). */
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const serviceParams = services.map((s) => ({ serviceSlug: s.slug }));
